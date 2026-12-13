@@ -1,0 +1,32 @@
+name: Confusing wording
+description: A child or a grown-up didn't understand what a card says.
+labels: [wording]
+body:
+  - type: input
+    id: card
+    attributes:
+      label: Card
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+  - type: textarea
+    id: text
+    attributes:
+      label: What the card says
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who was confused?
+      options:
+        - A child
+        - A grown-up
+        - Both
+  - type: textarea
+    id: problem
+    attributes:
+      label: What did they think it meant?
+    validations:
+      required: true

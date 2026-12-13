@@ -1,0 +1,30 @@
+{
+  "name": "tiny-wizards",
+  "version": "1.0.0",
+  "description": "Kid-friendly Magic: The Gathering decks: printable cards, kid wording, any language.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "build:letter": "node tools/build.mjs --paper letter",
+    "build:a4": "node tools/build.mjs --paper a4",
+    "build:printshop": "node tools/build.mjs --paper card",
+    "build:png": "node tools/build.mjs --paper png",
+    "kidify": "node tools/kidify.mjs",
+    "cards": "node tools/cards.mjs",
+    "pool": "node tools/pool.mjs",
+    "corpus": "node tools/corpus.mjs",
+    "lang": "node tools/lang.mjs",
+    "test": "node --test 'test/*.test.js'",
+    "golden": "UPDATE_GOLDEN=1 node --test 'test/golden.test.js'",
+    "site": "node tools/site.mjs",
+    "repo": "node tools/repo.mjs"
+  },
+  "dependencies": {
+    "puppeteer": "^23.11.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

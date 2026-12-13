@@ -1,0 +1,21 @@
+name: New card
+description: A new card for the game, from the New card page.
+title: "New card"
+labels: [proposal, card]
+body:
+  - type: markdown
+    attributes:
+      value: Made on the [Tiny Wizards site](https://agray427.github.io/tiny-wizards/#card). When you create this issue, a pull request with your change is opened for you, and you'll get a link to it here.
+  - type: textarea
+    id: change
+    attributes:
+      label: Change
+      description: Filled in by the site. If it's empty, paste what the site copied for you.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Questions, or anything the reviewer should know.

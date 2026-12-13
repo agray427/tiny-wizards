@@ -1,0 +1,85 @@
+name: Scryfall data
+
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: scryfall-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      PUPPETEER_SKIP_DOWNLOAD: 'true'
+      BRANCH: scryfall-sync
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run cards -- sync --refresh --slow
+
+      - name: Look for changes
+        id: diff
+        run: |
+          if git diff --quiet -- data/scryfall.json data/symbols.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Nothing changed on Scryfall."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git diff --stat -- data/scryfall.json data/symbols.json
+          fi
+
+      - name: Test with the new data
+        if: steps.diff.outputs.changed == 'true'
+        id: test
+        continue-on-error: true
+        shell: bash
+        run: npm test 2>&1 | tee test.log
+
+      - name: Open or update a pull request
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TESTS: ${{ steps.test.outcome }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git add data/scryfall.json data/symbols.json
+          git commit -m "Update Scryfall data"
+          git push --force origin "$BRANCH"
+          {
+            echo "Scryfall changed data for cards we use. This is the weekly check."
+            echo
+            echo '```'
+            git diff --stat HEAD~1 -- data/scryfall.json
+            echo '```'
+            echo
+            if [ "$TESTS" = "success" ]; then
+              echo "Tests pass, so every card's kid wording is unchanged."
+            else
+              echo "Tests fail. A card's wording probably changed on Scryfall. Check test/golden/en.txt with npm test, then npm run golden to accept it or update rules/phrasebook.json."
+              echo
+              echo '```'
+              grep -E "^not ok|^# (pass|fail)" test.log || true
+              echo '```'
+            fi
+          } > body.md
+          if gh pr view "$BRANCH" --json state -q .state 2>/dev/null | grep -q OPEN; then
+            gh pr edit "$BRANCH" --body-file body.md
+          else
+            gh pr create --head "$BRANCH" --title "Update Scryfall data" --body-file body.md
+          fi

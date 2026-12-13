@@ -1,0 +1,118 @@
+{
+  "{T}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/T.svg",
+    "english": "tap this permanent"
+  },
+  "{Q}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/Q.svg",
+    "english": "untap this permanent"
+  },
+  "{X}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/X.svg",
+    "english": "X generic mana"
+  },
+  "{0}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/0.svg",
+    "english": "zero mana"
+  },
+  "{1}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/1.svg",
+    "english": "one generic mana"
+  },
+  "{2}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/2.svg",
+    "english": "two generic mana"
+  },
+  "{3}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/3.svg",
+    "english": "three generic mana"
+  },
+  "{4}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/4.svg",
+    "english": "four generic mana"
+  },
+  "{5}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/5.svg",
+    "english": "five generic mana"
+  },
+  "{6}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/6.svg",
+    "english": "six generic mana"
+  },
+  "{7}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/7.svg",
+    "english": "seven generic mana"
+  },
+  "{8}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/8.svg",
+    "english": "eight generic mana"
+  },
+  "{9}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/9.svg",
+    "english": "nine generic mana"
+  },
+  "{10}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/10.svg",
+    "english": "ten generic mana"
+  },
+  "{11}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/11.svg",
+    "english": "eleven generic mana"
+  },
+  "{12}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/12.svg",
+    "english": "twelve generic mana"
+  },
+  "{13}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/13.svg",
+    "english": "thirteen generic mana"
+  },
+  "{14}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/14.svg",
+    "english": "fourteen generic mana"
+  },
+  "{15}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/15.svg",
+    "english": "fifteen generic mana"
+  },
+  "{16}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/16.svg",
+    "english": "sixteen generic mana"
+  },
+  "{17}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/17.svg",
+    "english": "seventeen generic mana"
+  },
+  "{18}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/18.svg",
+    "english": "eighteen generic mana"
+  },
+  "{19}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/19.svg",
+    "english": "nineteen generic mana"
+  },
+  "{20}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/20.svg",
+    "english": "twenty generic mana"
+  },
+  "{W}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/W.svg",
+    "english": "one white mana"
+  },
+  "{U}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/U.svg",
+    "english": "one blue mana"
+  },
+  "{B}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/B.svg",
+    "english": "one black mana"
+  },
+  "{R}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/R.svg",
+    "english": "one red mana"
+  },
+  "{G}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/G.svg",
+    "english": "one green mana"
+  }
+}

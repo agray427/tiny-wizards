@@ -1,0 +1,29 @@
+name: Online game problem
+description: Something in the online game didn't work or looked wrong.
+labels: [game]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: iPad, Android phone, laptop...
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+  - type: input
+    id: deck
+    attributes:
+      label: Your deck and the computer's deck
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag a screenshot here if you can.

@@ -1,0 +1,147 @@
+Gran espíritu del viento (Elemental de aire)
+  Criatura · Espíritu
+  Vuela
+  4/4
+Ángel amable (Ángel de piedad)
+  Criatura · Ángel
+  Vuela
+  Al entrar: ganas 3 vidas.
+  3/3
+Caballero y ayudante (Caballero asistente)
+  Criatura · Caballero humano
+  Daña primero
+  Al entrar: crea 1 Soldado (1/1).
+  2/2
+Centauro (Cazador centauro)
+  Criatura · Guerrero centauro
+  3/3
+Hijo de la noche
+  Criatura · Vampiro
+  Vínculo vital
+  2/1
+Nube que piensa (Vidente nimboide)
+  Criatura · Mago espíritu
+  Vuela
+  Al entrar: roba 1 carta.
+  2/1
+Dinosaurio enorme (Fauces pavorosas colosal)
+  Criatura · Dinosaurio
+  Arrolla
+  6/6
+Soldado del frente (Vanguardia de élite)
+  Criatura · Soldado humano
+  2/1
+Bosque
+  Tierra básica
+  Gírala para tener maná verde.
+Aliento escarchado
+  Instantáneo
+  Gira de lado hasta 2 criaturas. Esas criaturas se quedan de lado hasta después de su próximo despertar.
+Dragón bebé (Cría del horno)
+  Criatura · Dragón
+  Vuela
+  Paga {R}: esta criatura gana +1 de fuerza este turno. ¡Repite!
+  2/2
+Bestia que pisa fuerte (Compañero de Garruk)
+  Criatura · Bestia
+  Arrolla
+  3/2
+Crecimiento gigante
+  Instantáneo
+  Una criatura gana +3/+3 este turno.
+Araña gigante
+  Criatura · Araña
+  Alcance
+  2/4
+Sepulturero
+  Criatura · Zombi
+  Al entrar: si quieres, pon una carta de criatura de tu cementerio en tu mano.
+  2/2
+Gigante de las colinas
+  Criatura · Gigante
+  3/3
+Isla
+  Tierra básica
+  Gírala para tener maná azul.
+Bestia acorazada (Báloth lomo de cuero)
+  Criatura · Bestia
+  4/5
+Descarga de rayos
+  Instantáneo
+  Haz 3 de daño a cualquier objetivo.
+Elefante soldado (Loxodón rompelíneas)
+  Criatura · Soldado elefante
+  3/2
+Cuervo de niebla
+  Criatura · Pájaro
+  Vuela
+  Al entrar: devuelve una criatura a la mano de su dueño.
+  2/2
+Montaña
+  Tierra básica
+  Gírala para tener maná rojo.
+¡Destruye! (Asesinato)
+  Instantáneo
+  Destruye una criatura.
+Llanura
+  Tierra básica
+  Gírala para tener maná blanco.
+Mordisco (Mordisco rabioso)
+  Conjuro
+  Una criatura que controlas muerde a una criatura que no controlas. El mordisco hace tanto daño como su fuerza.
+Dar la alarma
+  Instantáneo
+  Crea 2 Soldados (1/1).
+Dragón shivano
+  Criatura · Dragón
+  Vuela
+  Paga {R}: esta criatura gana +1 de fuerza este turno. ¡Repite!
+  5/5
+Choque
+  Instantáneo
+  Haz 2 de daño a cualquier objetivo.
+Soldado
+  Ficha · Criatura · Soldado
+  1/1
+Cuervo de la tempestad
+  Criatura · Pájaro
+  Vuela
+  1/2
+Halcón colasol
+  Criatura · Pájaro
+  Vuela
+  1/1
+Pantano
+  Tierra básica
+  Gírala para tener maná negro.
+Gigante descomunal
+  Criatura · Gigante
+  Prisa
+  4/3
+Rata venenosa (Ratas tifoideas)
+  Criatura · Rata
+  Toque mortal
+  1/1
+¡Vuelve a casa! (Anular invocación)
+  Instantáneo
+  Devuelve una criatura a la mano de su dueño.
+Vampiro sigiloso (Vampiro entrometido)
+  Criatura · Explorador vampiro
+  Vuela, No puede bloquear
+  2/1
+Vampiro noble (Soberana vampira)
+  Criatura · Noble vampiro
+  Vuela
+  Al entrar: un oponente pierde 3 vidas y tú ganas 3.
+  3/4
+Lagarto de fuego (Piromante viashino)
+  Criatura · Mago lagarto
+  Al entrar: haz 2 de daño a un jugador.
+  2/1
+Zombi (Cadáver ambulante)
+  Criatura · Zombi
+  2/2
+Draco del viento
+  Criatura · Draco
+  Vuela
+  2/2

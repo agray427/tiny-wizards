@@ -1,0 +1,21 @@
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
+import { loadRules } from '../src/reword.js';
+import { cardId } from '../src/card.js';
+import { catalogCard } from '../src/catalog.js';
+import { useSymbols } from '../src/symbols.js';
+export { cardId };
+
+export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+export const json = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
+export const book = json('rules/phrasebook.json');
+export const snapshot = json('data/scryfall.json');
+useSymbols(json('data/symbols.json'));
+export const settings = json('data/settings.json');
+export const words = snapshot.types;
+export const rules = loadRules(book, settings, words);
+export const en = json('text/en.json');
+export const catalog = json('data/cards.json');
+export const decks = json('data/decks.json');
+export const cards = Object.keys(catalog).map((id) => catalogCard(id, catalog, snapshot));

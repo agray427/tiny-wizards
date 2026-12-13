@@ -1,0 +1,438 @@
+{
+  "air_elemental": {
+    "oracle_id": "7744bae4-a8b7-44a5-9b4c-0048ad4cc448",
+    "name": {
+      "en": "Big Wind Spirit",
+      "es": "Gran espíritu del viento"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "be2326dd-78c9-46bb-a459-306602939a41",
+      "focus": [50, 77],
+      "zoom": 1
+    }
+  },
+  "angel_of_mercy": {
+    "oracle_id": "a2daaf32-dbfe-4618-892e-0da24f63a44a",
+    "name": {
+      "en": "Kind Angel",
+      "es": "Ángel amable"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "dac5c913-4eb5-4cfb-9c24-223f14f07064",
+      "focus": [50, 29],
+      "zoom": 1
+    }
+  },
+  "attended_knight": {
+    "oracle_id": "b3eb8f65-5eba-42a9-a1b4-4f37b14d03d9",
+    "name": {
+      "en": "Knight and Helper",
+      "es": "Caballero y ayudante"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "c0f5cb3f-c27d-4b35-930f-00d806393796",
+      "focus": [50, 19],
+      "zoom": 1
+    }
+  },
+  "centaur_courser": {
+    "oracle_id": "2f5bf099-2e01-4e1c-9ebf-0ce0ac66939e",
+    "name": {
+      "en": "Centaur",
+      "es": "Centauro"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "03354b67-7df2-4b4b-a996-a37550e58561",
+      "focus": [50, 13],
+      "zoom": 1
+    }
+  },
+  "child_of_night": {
+    "oracle_id": "c650a7bc-e350-44a0-a698-d4a233d66156",
+    "art": {
+      "source": "scryfall",
+      "id": "e1f7a9a7-3679-4a18-a52a-e3a8ab16ad32",
+      "focus": [50, 33],
+      "zoom": 1
+    }
+  },
+  "cloudkin_seer": {
+    "oracle_id": "09bd4e1c-9861-481f-80dc-4de955c8d3af",
+    "name": {
+      "en": "Thinking Cloud",
+      "es": "Nube que piensa"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "e2111753-a930-403f-9d94-a86dfcb069da",
+      "focus": [50, 0],
+      "zoom": 1
+    }
+  },
+  "colossal_dreadmaw": {
+    "oracle_id": "08c7db90-c0cf-4482-b7ee-bb033e5996d2",
+    "name": {
+      "en": "Huge Dinosaur",
+      "es": "Dinosaurio enorme"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "76ac5b70-47db-4cdb-91e7-e5c18c42e516",
+      "focus": [50, 75],
+      "zoom": 1
+    }
+  },
+  "elite_vanguard": {
+    "oracle_id": "b3b9a87d-cb95-435c-90b6-037406cab32e",
+    "name": {
+      "en": "Front Soldier",
+      "es": "Soldado del frente"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "6bda0b4b-ab5a-4d91-9dd1-7a5a145b67f5",
+      "focus": [50, 21],
+      "zoom": 1
+    }
+  },
+  "forest": {
+    "oracle_id": "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+    "art": {
+      "source": "scryfall",
+      "id": "32af9f41-89e2-4e7a-9fec-fffe79cae077",
+      "focus": [50, 50],
+      "zoom": 1
+    }
+  },
+  "frost_breath": {
+    "oracle_id": "382097b3-f753-493c-bde4-101c0538feb4",
+    "art": {
+      "source": "scryfall",
+      "id": "1724ec5b-5437-4688-aa10-b327a0ae2654",
+      "focus": [50, 3],
+      "zoom": 1
+    }
+  },
+  "furnace_whelp": {
+    "oracle_id": "8422f1e0-00ca-4ffb-a6b2-e2c9f96d7f23",
+    "name": {
+      "en": "Baby Dragon",
+      "es": "Dragón bebé"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "1267597a-bbfe-4fb7-91b7-7fee371f0dfd",
+      "focus": [50, 0],
+      "zoom": 1
+    }
+  },
+  "garruks_companion": {
+    "oracle_id": "32fc8fa7-7e0a-4d4e-85cf-2f98b3fc6ecf",
+    "name": {
+      "en": "Stomping Beast",
+      "es": "Bestia que pisa fuerte"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "863c9a10-d83f-415b-adf2-2d0f870410b2",
+      "focus": [50, 63],
+      "zoom": 1
+    }
+  },
+  "giant_growth": {
+    "oracle_id": "5748ebf1-24e3-499d-ab7c-c2cebd462a24",
+    "art": {
+      "source": "scryfall",
+      "id": "d4db271b-b7f2-4a12-b606-2215bab4ac17",
+      "focus": [50, 0],
+      "zoom": 1
+    }
+  },
+  "giant_spider": {
+    "oracle_id": "e740ce2f-2134-473c-afa1-1b6d2d1e38ef",
+    "art": {
+      "source": "scryfall",
+      "id": "48a84e56-bed3-4f55-a41f-3aafa392ad16",
+      "focus": [50, 28],
+      "zoom": 1
+    }
+  },
+  "gravedigger": {
+    "oracle_id": "1a2030cc-d7ee-4059-b2d7-fb95ea8e267b",
+    "art": {
+      "source": "scryfall",
+      "id": "961dec46-b96e-486c-939f-9c11aa75bd04",
+      "focus": [50, 32],
+      "zoom": 1
+    }
+  },
+  "hill_giant": {
+    "oracle_id": "342199e0-15b6-4824-83da-25caef2592b3",
+    "art": {
+      "source": "scryfall",
+      "id": "14c2be6a-9ca6-4d3a-8dd0-db4ea40799f8",
+      "focus": [50, 0],
+      "zoom": 1
+    }
+  },
+  "island": {
+    "oracle_id": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+    "art": {
+      "source": "scryfall",
+      "id": "acf7b664-3e75-4018-81f6-2a14ab59f258",
+      "focus": [49, 50],
+      "zoom": 1
+    }
+  },
+  "leatherback_baloth": {
+    "oracle_id": "0ee14128-3bec-4b65-8ee4-619337d4ed45",
+    "name": {
+      "en": "Armored Beast",
+      "es": "Bestia acorazada"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "55f97b4c-42c7-4986-a150-0b8de11f0537",
+      "focus": [50, 0],
+      "zoom": 1
+    }
+  },
+  "lightning_strike": {
+    "oracle_id": "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb",
+    "art": {
+      "source": "scryfall",
+      "id": "7d541125-bfb8-4f88-8bf3-ad7b6af7ad1d",
+      "focus": [50, 0],
+      "zoom": 1
+    }
+  },
+  "loxodon_line_breaker": {
+    "oracle_id": "57f0f55d-4cf9-4a35-96dd-05c24c2a9a4f",
+    "name": {
+      "en": "Elephant Soldier",
+      "es": "Elefante soldado"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "928d4250-c379-4134-a263-7811c80a8760",
+      "focus": [50, 11],
+      "zoom": 1
+    }
+  },
+  "mist_raven": {
+    "oracle_id": "12654457-3aae-4046-a976-8e41c3f78927",
+    "art": {
+      "source": "scryfall",
+      "id": "0d98f0c4-021a-407a-8b0c-5500d804f959",
+      "focus": [50, 19],
+      "zoom": 1
+    }
+  },
+  "mountain": {
+    "oracle_id": "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+    "art": {
+      "source": "scryfall",
+      "id": "53fb7b99-9e47-46a6-9c8a-88e28b5197f1",
+      "focus": [50, 50],
+      "zoom": 1
+    }
+  },
+  "murder": {
+    "oracle_id": "938b4e2c-88d9-4637-bc00-e228920c9a78",
+    "name": {
+      "en": "Destroy!",
+      "es": "¡Destruye!"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "bdef7fea-2bd0-42a2-96f6-6def18bd7f0c",
+      "focus": [50, 0],
+      "zoom": 1
+    }
+  },
+  "plains": {
+    "oracle_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+    "art": {
+      "source": "scryfall",
+      "id": "a9891b7b-fc52-470c-9f74-292ae665f378",
+      "focus": [52, 50],
+      "zoom": 1
+    }
+  },
+  "rabid_bite": {
+    "oracle_id": "6d5dc34b-3eea-4b77-8db7-94bc30b14c4c",
+    "name": {
+      "en": "Bite",
+      "es": "Mordisco"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "2f573622-877b-4d21-adfc-40a32b7c2e6d",
+      "focus": [50, 36],
+      "zoom": 1
+    }
+  },
+  "raise_the_alarm": {
+    "oracle_id": "5b2364d7-a811-4595-a1b4-224c70555ffa",
+    "art": {
+      "source": "scryfall",
+      "id": "81d3e5c5-6531-48e7-9dd6-2db519dd61b1",
+      "focus": [50, 19],
+      "zoom": 1
+    }
+  },
+  "shivan_dragon": {
+    "oracle_id": "711eea87-0fa3-46e0-a42b-fa5a86455f04",
+    "art": {
+      "source": "scryfall",
+      "id": "7fec2b71-8fa9-4818-9c4f-5d2dcd2af495",
+      "focus": [50, 0],
+      "zoom": 1
+    }
+  },
+  "shock": {
+    "oracle_id": "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+    "art": {
+      "source": "scryfall",
+      "id": "60eeb025-704c-4a82-90b2-f91202ae30d9",
+      "focus": [50, 100],
+      "zoom": 1
+    }
+  },
+  "soldier": {
+    "oracle_id": "eac25f12-6459-438c-a09e-93e23d2cf80d",
+    "art": {
+      "source": "scryfall",
+      "id": "f9b56129-17a2-4512-a4d6-34779224473f",
+      "focus": [49, 8],
+      "zoom": 1.4
+    }
+  },
+  "storm_crow": {
+    "oracle_id": "000d5588-5a4c-434e-988d-396632ade42c",
+    "art": {
+      "source": "scryfall",
+      "id": "dfe87b59-b456-4532-a695-0dea3110d878",
+      "focus": [50, 46],
+      "zoom": 1
+    }
+  },
+  "suntail_hawk": {
+    "oracle_id": "a8d31e2f-7b2e-4135-8074-9e6ef778bd80",
+    "art": {
+      "source": "scryfall",
+      "id": "5fbdae0b-b4aa-40ff-9017-b4349bd6b627",
+      "focus": [50, 33],
+      "zoom": 1
+    }
+  },
+  "swamp": {
+    "oracle_id": "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+    "art": {
+      "source": "scryfall",
+      "id": "02cb5cfd-018e-4c5e-bef1-166262aa5f1d",
+      "focus": [54, 50],
+      "zoom": 1
+    }
+  },
+  "thundering_giant": {
+    "oracle_id": "d23329e2-4134-4e49-b9b6-5febef2bce31",
+    "art": {
+      "source": "scryfall",
+      "id": "98afd54f-2f86-4694-a688-ce3dcefccdbc",
+      "focus": [50, 10],
+      "zoom": 1
+    }
+  },
+  "typhoid_rats": {
+    "oracle_id": "d6ee6cc1-902d-4f56-afa5-6fa4813bfbbc",
+    "name": {
+      "en": "Poison Rat",
+      "es": "Rata venenosa"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "4490ce65-c73a-4809-abd1-ccc3175bd2a4",
+      "focus": [50, 78],
+      "zoom": 1
+    }
+  },
+  "unsummon": {
+    "oracle_id": "837182db-1bf3-4a2c-bd01-1af9d9873561",
+    "name": {
+      "en": "Go Back Home!",
+      "es": "¡Vuelve a casa!"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "ddad9f16-52d5-49de-82b0-b1a5294a9c44",
+      "focus": [50, 51],
+      "zoom": 1
+    }
+  },
+  "vampire_interloper": {
+    "oracle_id": "b753d7dd-4c6b-4472-a009-671572f927eb",
+    "name": {
+      "en": "Sneaky Vampire",
+      "es": "Vampiro sigiloso"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "48105c2e-ee36-4117-b56b-3440298da995",
+      "focus": [50, 21],
+      "zoom": 1
+    }
+  },
+  "vampire_sovereign": {
+    "oracle_id": "49c7b7c6-c8dc-4871-9103-b057d2034c3e",
+    "name": {
+      "en": "Noble Vampire",
+      "es": "Vampiro noble"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "ee338221-ead9-4b89-8b0c-12745c4ca13d",
+      "focus": [50, 23],
+      "zoom": 1
+    }
+  },
+  "viashino_pyromancer": {
+    "oracle_id": "5e78e6e0-60f0-4c3c-b8dd-bd673f5152b8",
+    "name": {
+      "en": "Fire Lizard",
+      "es": "Lagarto de fuego"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "a82fdb2f-b199-44ff-9615-90fc074cb8b0",
+      "focus": [50, 78],
+      "zoom": 1
+    }
+  },
+  "walking_corpse": {
+    "oracle_id": "fea95888-e16a-4209-9cd4-623f7f4d2f67",
+    "name": {
+      "en": "Zombie",
+      "es": "Zombi"
+    },
+    "art": {
+      "source": "scryfall",
+      "id": "8e033384-3334-4082-9541-f2443d3bc424",
+      "focus": [50, 39],
+      "zoom": 1
+    }
+  },
+  "wind_drake": {
+    "oracle_id": "d6ffdaf0-ac08-4de9-bbce-2eab2f86bcca",
+    "art": {
+      "source": "scryfall",
+      "id": "5e227a63-abea-494e-9d66-6ff0a3da14ca",
+      "focus": [50, 1],
+      "zoom": 1
+    }
+  }
+}

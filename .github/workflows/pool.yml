@@ -1,0 +1,74 @@
+name: Card pool
+
+on:
+  schedule:
+    - cron: '23 6 1 1,4,7,10 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: pool-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      PUPPETEER_SKIP_DOWNLOAD: 'true'
+      BRANCH: pool-sync
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run pool -- sync --slow | tee sync.log
+
+      - name: Look for changes
+        id: diff
+        run: |
+          if git diff --quiet -- data/pool.csv; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "The pool is unchanged."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open or update a pull request
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          added=$(git diff -U0 -- data/pool.csv | grep '^+[^+]' | cut -d, -f1 | sed 's/^+//' | head -200)
+          gone=$(git diff -U0 -- data/pool.csv | grep '^-[^-]' | cut -d, -f1 | sed 's/^-//' | head -200)
+          git switch -C "$BRANCH"
+          git add data/pool.csv
+          git commit -m "Update card pool"
+          git push --force origin "$BRANCH"
+          {
+            echo "The quarterly run of the query in data/pool.json changed the card pool."
+            echo
+            grep -E "match the query|data/pool.csv|kept the most" sync.log || true
+            echo
+            echo "### Added"
+            echo "$added" | sed 's/^/- /'
+            echo
+            echo "### Gone"
+            echo "$gone" | sed 's/^/- /'
+            echo
+            echo "To keep a card out, add it to \"remove\" in data/pool.json with a reason. To let a keyword in, add it to \"keywords\"."
+          } > body.md
+          if gh pr view "$BRANCH" --json state -q .state 2>/dev/null | grep -q OPEN; then
+            gh pr edit "$BRANCH" --body-file body.md
+          else
+            gh pr create --head "$BRANCH" --title "Update card pool" --body-file body.md
+          fi

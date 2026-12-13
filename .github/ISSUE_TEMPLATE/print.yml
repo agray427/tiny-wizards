@@ -1,0 +1,35 @@
+name: Print problem
+description: Something came out wrong on paper.
+labels: [print]
+body:
+  - type: input
+    id: paper
+    attributes:
+      label: Paper
+  - type: input
+    id: printer
+    attributes:
+      label: Printer or print shop
+  - type: input
+    id: language
+    attributes:
+      label: Language
+  - type: input
+    id: decks
+    attributes:
+      label: Decks
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: photo
+    attributes:
+      label: Photo
+      description: Drag a photo of the print here if you can.

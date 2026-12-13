@@ -1,0 +1,1976 @@
+{
+  "types": {
+    "supertypes": [
+      "Basic",
+      "Elite",
+      "Legendary",
+      "Ongoing",
+      "Snow",
+      "Token",
+      "World"
+    ],
+    "card_types": [
+      "Artifact",
+      "Battle",
+      "Boss",
+      "Conspiracy",
+      "Creature",
+      "Dungeon",
+      "Emblem",
+      "Enchantment",
+      "Event",
+      "Hero",
+      "Instant",
+      "Kindred",
+      "Land",
+      "Phenomenon",
+      "Plane",
+      "Planeswalker",
+      "Scheme",
+      "Sorcery",
+      "Vanguard"
+    ],
+    "subtypes": [
+      "Adventure",
+      "Advisor",
+      "Aenar",
+      "Aetherborn",
+      "Alien",
+      "Ally",
+      "Andorian",
+      "Android",
+      "Angel",
+      "Antelope",
+      "Ape",
+      "Arcane",
+      "Archer",
+      "Archon",
+      "Armadillo",
+      "Army",
+      "Artificer",
+      "Assassin",
+      "Assembly-Worker",
+      "Astartes",
+      "Atog",
+      "Attraction",
+      "Aura",
+      "Aurochs",
+      "Automaton",
+      "Avatar",
+      "Azra",
+      "Background",
+      "Badger",
+      "Bajoran",
+      "Balloon",
+      "Barbarian",
+      "Bard",
+      "Basilisk",
+      "Bat",
+      "Bear",
+      "Beast",
+      "Beaver",
+      "Beeble",
+      "Beholder",
+      "Berserker",
+      "Betazoid",
+      "Bird",
+      "Bison",
+      "Blinkmoth",
+      "Blood",
+      "Boar",
+      "Bobblehead",
+      "Bolian",
+      "Book",
+      "Borg",
+      "Brainiac",
+      "Brikar",
+      "Bringer",
+      "Brushwagg",
+      "C'tan",
+      "Caitian",
+      "Camarid",
+      "Camel",
+      "Capybara",
+      "Cardassian",
+      "Caribou",
+      "Carrier",
+      "Cartouche",
+      "Case",
+      "Cat",
+      "Cave",
+      "Centaur",
+      "Chicken",
+      "Child",
+      "Chimera",
+      "Chorus",
+      "Citizen",
+      "Class",
+      "Cleric",
+      "Cloud",
+      "Clown",
+      "Clue",
+      "Cockatrice",
+      "Communicator",
+      "Construct",
+      "Contraption",
+      "Coward",
+      "Coyote",
+      "Crab",
+      "Crocodile",
+      "Curse",
+      "Custodes",
+      "Cyberman",
+      "Cyclops",
+      "Dalek",
+      "Dauthi",
+      "Demigod",
+      "Demon",
+      "Denobulan",
+      "Desert",
+      "Deserter",
+      "Detective",
+      "Devil",
+      "Dinosaur",
+      "Djinn",
+      "Doctor",
+      "Dog",
+      "Dragon",
+      "Drake",
+      "Dreadnought",
+      "Drix",
+      "Drone",
+      "Druid",
+      "Dryad",
+      "Dwarf",
+      "Echidna",
+      "Edosian",
+      "Efreet",
+      "Egg",
+      "El-Aurian",
+      "Elder",
+      "Eldrazi",
+      "Elemental",
+      "Elephant",
+      "Elf",
+      "Elk",
+      "Employee",
+      "Equipment",
+      "Eternal",
+      "Excalbian",
+      "Eye",
+      "Faerie",
+      "Ferengi",
+      "Ferret",
+      "Fish",
+      "Flagbearer",
+      "Food",
+      "Forest",
+      "Fortification",
+      "Fox",
+      "Fractal",
+      "Frog",
+      "Fungus",
+      "Gamer",
+      "Gamma",
+      "Gargoyle",
+      "Gate",
+      "Germ",
+      "Giant",
+      "Giraffe",
+      "Gith",
+      "Glimmer",
+      "Gnoll",
+      "Gnome",
+      "Goat",
+      "Goblin",
+      "God",
+      "Gold",
+      "Golem",
+      "Gorgon",
+      "Gorn",
+      "Graveborn",
+      "Gremlin",
+      "Griffin",
+      "Guest",
+      "Hag",
+      "Halfling",
+      "Hamster",
+      "Harpy",
+      "Head",
+      "Hedgehog",
+      "Hellion",
+      "Hero",
+      "Hippo",
+      "Hippogriff",
+      "Hirogen",
+      "Homarid",
+      "Homunculus",
+      "Horror",
+      "Horse",
+      "Human",
+      "Hydra",
+      "Hyena",
+      "Illusion",
+      "Illyrian",
+      "Imp",
+      "Incarnation",
+      "Incubator",
+      "Infinity",
+      "Inhuman",
+      "Inkling",
+      "Inquisitor",
+      "Insect",
+      "Island",
+      "Jackal",
+      "Jellyfish",
+      "Jem'Hadar",
+      "Juggernaut",
+      "Junk",
+      "Kangaroo",
+      "Kavu",
+      "Kelpien",
+      "Kirin",
+      "Kithkin",
+      "Klingon",
+      "Knight",
+      "Kobold",
+      "Kor",
+      "Kraken",
+      "Kree",
+      "Kwejian",
+      "Lair",
+      "Lamia",
+      "Lammasu",
+      "Lanthanite",
+      "Leech",
+      "Lemur",
+      "Lesson",
+      "Leviathan",
+      "Lhurgoyf",
+      "Licid",
+      "Lizard",
+      "Llama",
+      "Lobster",
+      "Locus",
+      "Manticore",
+      "Map",
+      "Masticore",
+      "Medusan",
+      "Melkotian",
+      "Mercenary",
+      "Merfolk",
+      "Metathran",
+      "Mindless-One",
+      "Mine",
+      "Minion",
+      "Minotaur",
+      "Mite",
+      "Mole",
+      "Monger",
+      "Mongoose",
+      "Monk",
+      "Monkey",
+      "Moogle",
+      "Moonfolk",
+      "Mount",
+      "Mountain",
+      "Mouse",
+      "Mutant",
+      "Myr",
+      "Mystic",
+      "Na'kuhl",
+      "Naga",
+      "Nautilus",
+      "Necron",
+      "Nephilim",
+      "Nightmare",
+      "Nightstalker",
+      "Ninja",
+      "Noble",
+      "Noggle",
+      "Nomad",
+      "Nymph",
+      "Ocampa",
+      "Octopus",
+      "Officer",
+      "Ogre",
+      "Omen",
+      "Ooze",
+      "Orb",
+      "Orc",
+      "Orgg",
+      "Orion",
+      "Otter",
+      "Ouphe",
+      "Ox",
+      "Oyster",
+      "Pangolin",
+      "Peasant",
+      "Pegasus",
+      "Pentavite",
+      "Performer",
+      "Pest",
+      "Phelddagrif",
+      "Phoenix",
+      "Phyrexian",
+      "Pilot",
+      "Pincher",
+      "Pirate",
+      "Plains",
+      "Plan",
+      "Planet",
+      "Plant",
+      "Platypus",
+      "Porcupine",
+      "Possum",
+      "Power-Plant",
+      "Powerstone",
+      "Praetor",
+      "Primarch",
+      "Prism",
+      "Processor",
+      "Q",
+      "Qu",
+      "Rabbit",
+      "Raccoon",
+      "Ranger",
+      "Rat",
+      "Rebel",
+      "Reflection",
+      "Reveler",
+      "Rhino",
+      "Rigger",
+      "Robot",
+      "Rogue",
+      "Role",
+      "Romulan",
+      "Room",
+      "Rukh",
+      "Rune",
+      "Sable",
+      "Saga",
+      "Salamander",
+      "Samurai",
+      "Sand",
+      "Saproling",
+      "Satyr",
+      "Scarecrow",
+      "Scientist",
+      "Scion",
+      "Scorpion",
+      "Scout",
+      "Sculpture",
+      "Seal",
+      "Serf",
+      "Serpent",
+      "Servo",
+      "Shade",
+      "Shaman",
+      "Shapeshifter",
+      "Shard",
+      "Shark",
+      "Sheep",
+      "Shi'ar",
+      "Shrine",
+      "Siren",
+      "Skeleton",
+      "Skrull",
+      "Skunk",
+      "Slith",
+      "Sliver",
+      "Sloth",
+      "Slug",
+      "Snail",
+      "Snake",
+      "Soldier",
+      "Soltari",
+      "Sorcerer",
+      "Spacecraft",
+      "Spawn",
+      "Specter",
+      "Spellshaper",
+      "Sphere",
+      "Sphinx",
+      "Spider",
+      "Spike",
+      "Spirit",
+      "Splinter",
+      "Sponge",
+      "Spy",
+      "Squid",
+      "Squirrel",
+      "Starfish",
+      "Stone",
+      "Surrakar",
+      "Survivor",
+      "Swamp",
+      "Symbiote",
+      "Synth",
+      "Talaxian",
+      "Talosian",
+      "Tamarian",
+      "Teddy",
+      "Tellarite",
+      "Tentacle",
+      "Terminus",
+      "Tetravite",
+      "Thalakos",
+      "Tholian",
+      "Thopter",
+      "Thrull",
+      "Tiefling",
+      "Time Lord",
+      "Tosk",
+      "Tower",
+      "Town",
+      "Toy",
+      "Trap",
+      "Treasure",
+      "Treefolk",
+      "Tribble",
+      "Trill",
+      "Trilobite",
+      "Triskelavite",
+      "Troll",
+      "Turtle",
+      "Tyranid",
+      "Unicorn",
+      "Urza's",
+      "Urzan",
+      "Utrom",
+      "Vampire",
+      "Varmint",
+      "Vau-N'Akat",
+      "Vedalken",
+      "Vehicle",
+      "Villain",
+      "Volver",
+      "Vorta",
+      "Vulcan",
+      "Wall",
+      "Walrus",
+      "Warlock",
+      "Warrior",
+      "Weasel",
+      "Weird",
+      "Werewolf",
+      "Whale",
+      "Wizard",
+      "Wolf",
+      "Wolverine",
+      "Wombat",
+      "Worm",
+      "Wraith",
+      "Wurm",
+      "Xindi",
+      "Yeti",
+      "Zombie",
+      "Zubera"
+    ]
+  },
+  "oracle": {
+    "7744bae4-a8b7-44a5-9b4c-0048ad4cc448": {
+      "name": "Air Elemental",
+      "mana_cost": "{3}{U}{U}",
+      "cmc": 5,
+      "type_line": "Creature — Elemental",
+      "oracle_text": "Flying",
+      "power": "4",
+      "toughness": "4",
+      "colors": [
+        "U"
+      ],
+      "color_identity": [
+        "U"
+      ],
+      "keywords": [
+        "Flying"
+      ],
+      "printed_names": {
+        "es": "Elemental de aire",
+        "fr": "Élémental d'air",
+        "de": "Luftelementar",
+        "it": "Elementale dell'Aria",
+        "pt-BR": "Elemental do Ar",
+        "ja": "大気の精霊",
+        "ko": "공기의 정령",
+        "ru": "Элементаль Воздуха",
+        "zh-Hans": "大气元素",
+        "zh-Hant": "大氣元素"
+      }
+    },
+    "a2daaf32-dbfe-4618-892e-0da24f63a44a": {
+      "name": "Angel of Mercy",
+      "mana_cost": "{4}{W}",
+      "cmc": 5,
+      "type_line": "Creature — Angel",
+      "oracle_text": "Flying\nWhen this creature enters, you gain 3 life.",
+      "power": "3",
+      "toughness": "3",
+      "colors": [
+        "W"
+      ],
+      "color_identity": [
+        "W"
+      ],
+      "keywords": [
+        "Flying"
+      ],
+      "printed_names": {
+        "es": "Ángel de piedad",
+        "fr": "Ange de miséricorde",
+        "de": "Engel der Gnade",
+        "it": "Angelo della Misericordia",
+        "pt-BR": "Anjo de Misericórdia",
+        "ja": "慈悲の天使",
+        "ko": null,
+        "ru": "Ангел Милосердия",
+        "zh-Hans": "慈悲天使",
+        "zh-Hant": null
+      }
+    },
+    "b3eb8f65-5eba-42a9-a1b4-4f37b14d03d9": {
+      "name": "Attended Knight",
+      "mana_cost": "{2}{W}",
+      "cmc": 3,
+      "type_line": "Creature — Human Knight",
+      "oracle_text": "First strike\nWhen this creature enters, create a 1/1 white Soldier creature token.",
+      "power": "2",
+      "toughness": "2",
+      "colors": [
+        "W"
+      ],
+      "color_identity": [
+        "W"
+      ],
+      "keywords": [
+        "First strike"
+      ],
+      "tokens": [
+        "eac25f12-6459-438c-a09e-93e23d2cf80d"
+      ],
+      "printed_names": {
+        "es": "Caballero asistente",
+        "fr": "Chevalière accompagnée",
+        "de": "Aufgewartete Ritterin",
+        "it": "Cavaliera Scortata",
+        "pt-BR": "Cavaleiro Acompanhado",
+        "ja": "従者つきの騎士",
+        "ko": "수행원을 거느린 기사",
+        "ru": "Сопровождаемый Рыцарь",
+        "zh-Hans": "扈伴骑士",
+        "zh-Hant": "扈伴騎士"
+      }
+    },
+    "2f5bf099-2e01-4e1c-9ebf-0ce0ac66939e": {
+      "name": "Centaur Courser",
+      "mana_cost": "{2}{G}",
+      "cmc": 3,
+      "type_line": "Creature — Centaur Warrior",
+      "oracle_text": "",
+      "power": "3",
+      "toughness": "3",
+      "colors": [
+        "G"
+      ],
+      "color_identity": [
+        "G"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Cazador centauro",
+        "fr": "Coursier centaure",
+        "de": "Zentauren-Renner",
+        "it": "Corsiera Centaura",
+        "pt-BR": "Centaura-caçadora",
+        "ja": "ケンタウルスの狩猟者",
+        "ko": "발빠른 켄타우로스",
+        "ru": "Быстроногий Кентавр",
+        "zh-Hans": "半人骏马",
+        "zh-Hant": "半人駿馬"
+      }
+    },
+    "c650a7bc-e350-44a0-a698-d4a233d66156": {
+      "name": "Child of Night",
+      "mana_cost": "{1}{B}",
+      "cmc": 2,
+      "type_line": "Creature — Vampire",
+      "oracle_text": "Lifelink",
+      "power": "2",
+      "toughness": "1",
+      "colors": [
+        "B"
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "keywords": [
+        "Lifelink"
+      ],
+      "printed_names": {
+        "es": "Hijo de la noche",
+        "fr": "Enfant de la nuit",
+        "de": "Kind der Nacht",
+        "it": "Figlia della Notte",
+        "pt-BR": "Filha da Noite",
+        "ja": "夜の子",
+        "ko": "밤의 자식",
+        "ru": "Дитя Ночи",
+        "zh-Hans": "暗夜之子",
+        "zh-Hant": "暗夜之子"
+      }
+    },
+    "09bd4e1c-9861-481f-80dc-4de955c8d3af": {
+      "name": "Cloudkin Seer",
+      "mana_cost": "{2}{U}",
+      "cmc": 3,
+      "type_line": "Creature — Elemental Wizard",
+      "oracle_text": "Flying\nWhen this creature enters, draw a card.",
+      "power": "2",
+      "toughness": "1",
+      "colors": [
+        "U"
+      ],
+      "color_identity": [
+        "U"
+      ],
+      "keywords": [
+        "Flying"
+      ],
+      "printed_names": {
+        "es": "Vidente nimboide",
+        "fr": "Voyante sangnuage",
+        "de": "Wolkensippen-Seherin",
+        "it": "Veggente Nembiforme",
+        "pt-BR": "Vidente Nubígena",
+        "ja": "雲族の予見者",
+        "ko": "구름 일족 예언자",
+        "ru": "Тучерожденная Провидица",
+        "zh-Hans": "云身预言师",
+        "zh-Hant": "雲身預言師"
+      }
+    },
+    "08c7db90-c0cf-4482-b7ee-bb033e5996d2": {
+      "name": "Colossal Dreadmaw",
+      "mana_cost": "{4}{G}{G}",
+      "cmc": 6,
+      "type_line": "Creature — Dinosaur",
+      "oracle_text": "Trample (This creature can deal excess combat damage to the player or planeswalker it's attacking.)",
+      "power": "6",
+      "toughness": "6",
+      "colors": [
+        "G"
+      ],
+      "color_identity": [
+        "G"
+      ],
+      "keywords": [
+        "Trample"
+      ],
+      "printed_names": {
+        "es": "Fauces pavorosas colosal",
+        "fr": "Gueuleffroi colossal",
+        "de": "Kolossales Schreckensmaul",
+        "it": "Fauce del Terrore Colossale",
+        "pt-BR": "Bocarra Sinistra Colossal",
+        "ja": "巨大な戦慄大口",
+        "ko": "거대한 공포턱",
+        "ru": "Исполинский Смертеглот",
+        "zh-Hans": "庞巨血口龙",
+        "zh-Hant": "龐巨血口龍"
+      }
+    },
+    "b3b9a87d-cb95-435c-90b6-037406cab32e": {
+      "name": "Elite Vanguard",
+      "mana_cost": "{W}",
+      "cmc": 1,
+      "type_line": "Creature — Human Soldier",
+      "oracle_text": "",
+      "power": "2",
+      "toughness": "1",
+      "colors": [
+        "W"
+      ],
+      "color_identity": [
+        "W"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Vanguardia de élite",
+        "fr": "Avant-garde d'élite",
+        "de": "Elite-Vorhut",
+        "it": "Avanguardia d'Elite",
+        "pt-BR": "Vanguarda de Elite",
+        "ja": "先兵の精鋭",
+        "ko": "정예 선봉부대",
+        "ru": "Элитный Авангард",
+        "zh-Hans": "菁英先锋",
+        "zh-Hant": "菁英先鋒"
+      }
+    },
+    "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6": {
+      "name": "Forest",
+      "mana_cost": "",
+      "cmc": 0,
+      "type_line": "Basic Land — Forest",
+      "oracle_text": "({T}: Add {G}.)",
+      "colors": [],
+      "color_identity": [
+        "G"
+      ],
+      "produced_mana": [
+        "G"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Bosque",
+        "fr": "Forêt",
+        "de": "Wald",
+        "it": "Foresta",
+        "pt-BR": "Floresta",
+        "ja": "森",
+        "ko": "숲",
+        "ru": "Лес",
+        "zh-Hans": "树林",
+        "zh-Hant": "樹林"
+      }
+    },
+    "382097b3-f753-493c-bde4-101c0538feb4": {
+      "name": "Frost Breath",
+      "mana_cost": "{2}{U}",
+      "cmc": 3,
+      "type_line": "Instant",
+      "oracle_text": "Tap up to two target creatures. Those creatures don't untap during their controller's next untap step.",
+      "colors": [
+        "U"
+      ],
+      "color_identity": [
+        "U"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Aliento escarchado",
+        "fr": "Souffle de givre",
+        "de": "Frosthauch",
+        "it": "Soffio Gelato",
+        "pt-BR": "Hálito Congelador",
+        "ja": "霜のブレス",
+        "ko": "서리입김",
+        "ru": "Морозное Дыхание",
+        "zh-Hans": "霜息",
+        "zh-Hant": "霜息"
+      }
+    },
+    "8422f1e0-00ca-4ffb-a6b2-e2c9f96d7f23": {
+      "name": "Furnace Whelp",
+      "mana_cost": "{2}{R}{R}",
+      "cmc": 4,
+      "type_line": "Creature — Dragon",
+      "oracle_text": "Flying\n{R}: This creature gets +1/+0 until end of turn.",
+      "power": "2",
+      "toughness": "2",
+      "colors": [
+        "R"
+      ],
+      "color_identity": [
+        "R"
+      ],
+      "keywords": [
+        "Flying"
+      ],
+      "printed_names": {
+        "es": "Cría del horno",
+        "fr": "Dragonnet du fourneau",
+        "de": "Welpe der Schmelze",
+        "it": "Cucciolo della Fornace",
+        "pt-BR": "Filhote da Fornalha",
+        "ja": "焼炉の仔",
+        "ko": "용광로 새끼용",
+        "ru": "Детеныш Горнила",
+        "zh-Hans": "熔炉幼龙",
+        "zh-Hant": "熔爐幼龍"
+      }
+    },
+    "32fc8fa7-7e0a-4d4e-85cf-2f98b3fc6ecf": {
+      "name": "Garruk's Companion",
+      "mana_cost": "{G}{G}",
+      "cmc": 2,
+      "type_line": "Creature — Beast",
+      "oracle_text": "Trample (This creature can deal excess combat damage to the player or planeswalker it's attacking.)",
+      "power": "3",
+      "toughness": "2",
+      "colors": [
+        "G"
+      ],
+      "color_identity": [
+        "G"
+      ],
+      "keywords": [
+        "Trample"
+      ],
+      "printed_names": {
+        "es": "Compañero de Garruk",
+        "fr": "Compagnon de Garruk",
+        "de": "Garruks Begleiter",
+        "it": "Compagno di Garruk",
+        "pt-BR": "Companheiro de Garruk",
+        "ja": "ガラクの仲間",
+        "ko": "개럭의 단짝",
+        "ru": "Спутник Гаррука",
+        "zh-Hans": "贾路的旅伴",
+        "zh-Hant": "賈路的旅伴"
+      }
+    },
+    "5748ebf1-24e3-499d-ab7c-c2cebd462a24": {
+      "name": "Giant Growth",
+      "mana_cost": "{G}",
+      "cmc": 1,
+      "type_line": "Instant",
+      "oracle_text": "Target creature gets +3/+3 until end of turn.",
+      "colors": [
+        "G"
+      ],
+      "color_identity": [
+        "G"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Crecimiento gigante",
+        "fr": "Croissance gigantesque",
+        "de": "Riesenwuchs",
+        "it": "Crescita Gigante",
+        "pt-BR": "Crescimento Desenfreado",
+        "ja": "巨大化",
+        "ko": "거대화",
+        "ru": "Исполинский Рост",
+        "zh-Hans": "变巨术",
+        "zh-Hant": "變巨術"
+      }
+    },
+    "e740ce2f-2134-473c-afa1-1b6d2d1e38ef": {
+      "name": "Giant Spider",
+      "mana_cost": "{3}{G}",
+      "cmc": 4,
+      "type_line": "Creature — Spider",
+      "oracle_text": "Reach (This creature can block creatures with flying.)",
+      "power": "2",
+      "toughness": "4",
+      "colors": [
+        "G"
+      ],
+      "color_identity": [
+        "G"
+      ],
+      "keywords": [
+        "Reach"
+      ],
+      "printed_names": {
+        "es": "Araña gigante",
+        "fr": "Araignée géante",
+        "de": "Riesenspinne",
+        "it": "Ragno Gigante",
+        "pt-BR": "Aranha Gigante",
+        "ja": "大蜘蛛",
+        "ko": "거대한 거미",
+        "ru": "Гигантский Паук",
+        "zh-Hans": "巨型蜘蛛",
+        "zh-Hant": "巨型蜘蛛"
+      }
+    },
+    "1a2030cc-d7ee-4059-b2d7-fb95ea8e267b": {
+      "name": "Gravedigger",
+      "mana_cost": "{3}{B}",
+      "cmc": 4,
+      "type_line": "Creature — Zombie",
+      "oracle_text": "When this creature enters, you may return target creature card from your graveyard to your hand.",
+      "power": "2",
+      "toughness": "2",
+      "colors": [
+        "B"
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Sepulturero",
+        "fr": "Fossoyeur",
+        "de": "Totengräber",
+        "it": "Scavatombe",
+        "pt-BR": "Coveiro",
+        "ja": "グレイブディガー",
+        "ko": "시체 도둑",
+        "ru": "Могильщик",
+        "zh-Hans": "掘墓怪",
+        "zh-Hant": "掘墓怪"
+      }
+    },
+    "342199e0-15b6-4824-83da-25caef2592b3": {
+      "name": "Hill Giant",
+      "mana_cost": "{3}{R}",
+      "cmc": 4,
+      "type_line": "Creature — Giant",
+      "oracle_text": "",
+      "power": "3",
+      "toughness": "3",
+      "colors": [
+        "R"
+      ],
+      "color_identity": [
+        "R"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Gigante de las colinas",
+        "fr": "Géant des collines",
+        "de": "Hügelriese",
+        "it": "Gigante delle Colline",
+        "pt-BR": "Gigante da Colina",
+        "ja": "丘巨人",
+        "ko": null,
+        "ru": "Гигант с Холмов",
+        "zh-Hans": "山丘巨人",
+        "zh-Hant": null
+      }
+    },
+    "b2c6aa39-2d2a-459c-a555-fb48ba993373": {
+      "name": "Island",
+      "mana_cost": "",
+      "cmc": 0,
+      "type_line": "Basic Land — Island",
+      "oracle_text": "({T}: Add {U}.)",
+      "colors": [],
+      "color_identity": [
+        "U"
+      ],
+      "produced_mana": [
+        "U"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Isla",
+        "fr": "Île",
+        "de": "Insel",
+        "it": "Isola",
+        "pt-BR": "Ilha",
+        "ja": "島",
+        "ko": "섬",
+        "ru": "Остров",
+        "zh-Hans": "海岛",
+        "zh-Hant": "海島"
+      }
+    },
+    "0ee14128-3bec-4b65-8ee4-619337d4ed45": {
+      "name": "Leatherback Baloth",
+      "mana_cost": "{G}{G}{G}",
+      "cmc": 3,
+      "type_line": "Creature — Beast",
+      "oracle_text": "",
+      "power": "4",
+      "toughness": "5",
+      "colors": [
+        "G"
+      ],
+      "color_identity": [
+        "G"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Báloth lomo de cuero",
+        "fr": "Baloth luth",
+        "de": "Lederrückenbaloth",
+        "it": "Baloth Dorso di Cuoio",
+        "pt-BR": "Baloth Dorso-de-Couro",
+        "ja": "皮背のベイロス",
+        "ko": null,
+        "ru": "Кожистый Балот",
+        "zh-Hans": "革龟巴洛西",
+        "zh-Hant": null
+      }
+    },
+    "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb": {
+      "name": "Lightning Strike",
+      "mana_cost": "{1}{R}",
+      "cmc": 2,
+      "type_line": "Instant",
+      "oracle_text": "Lightning Strike deals 3 damage to any target.",
+      "colors": [
+        "R"
+      ],
+      "color_identity": [
+        "R"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Descarga de rayos",
+        "fr": "Frappe foudroyante",
+        "de": "Blitzeinschlag",
+        "it": "Colpo di Fulmine",
+        "pt-BR": "Golpe Relampejante",
+        "ja": "稲妻の一撃",
+        "ko": "번개 강타",
+        "ru": "Удар Грома",
+        "zh-Hans": "闪电炼击",
+        "zh-Hant": "閃電煉擊"
+      }
+    },
+    "57f0f55d-4cf9-4a35-96dd-05c24c2a9a4f": {
+      "name": "Loxodon Line Breaker",
+      "mana_cost": "{2}{W}",
+      "cmc": 3,
+      "type_line": "Creature — Elephant Soldier",
+      "oracle_text": "",
+      "power": "3",
+      "toughness": "2",
+      "colors": [
+        "W"
+      ],
+      "color_identity": [
+        "W"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Loxodón rompelíneas",
+        "fr": "Briseur de ligne loxodon",
+        "de": "Loxodon-Frontbrecher",
+        "it": "Lossodonte Spezzaranghi",
+        "pt-BR": "Desformador Loxodonte",
+        "ja": "ロクソドンの戦線砕き",
+        "ko": "록소돈 전열 파괴자",
+        "ru": "Прорвавший Строй Локсодон",
+        "zh-Hans": "破阵象族",
+        "zh-Hant": "破陣象族"
+      }
+    },
+    "12654457-3aae-4046-a976-8e41c3f78927": {
+      "name": "Mist Raven",
+      "mana_cost": "{2}{U}{U}",
+      "cmc": 4,
+      "type_line": "Creature — Bird",
+      "oracle_text": "Flying\nWhen this creature enters, return target creature to its owner's hand.",
+      "power": "2",
+      "toughness": "2",
+      "colors": [
+        "U"
+      ],
+      "color_identity": [
+        "U"
+      ],
+      "keywords": [
+        "Flying"
+      ],
+      "printed_names": {
+        "es": "Cuervo de niebla",
+        "fr": "Corbeau des brumes",
+        "de": "Nebelrabe",
+        "it": "Corvo della Nebbia",
+        "pt-BR": "Corvo das Brumas",
+        "ja": "霧鴉",
+        "ko": "안개 갈가마귀",
+        "ru": "Туманный Ворон",
+        "zh-Hans": "雾鸦",
+        "zh-Hant": "霧鴉"
+      }
+    },
+    "a3fb7228-e76b-4e96-a40e-20b5fed75685": {
+      "name": "Mountain",
+      "mana_cost": "",
+      "cmc": 0,
+      "type_line": "Basic Land — Mountain",
+      "oracle_text": "({T}: Add {R}.)",
+      "colors": [],
+      "color_identity": [
+        "R"
+      ],
+      "produced_mana": [
+        "R"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Montaña",
+        "fr": "Montagne",
+        "de": "Gebirge",
+        "it": "Montagna",
+        "pt-BR": "Montanha",
+        "ja": "山",
+        "ko": "산",
+        "ru": "Гора",
+        "zh-Hans": "山脉",
+        "zh-Hant": "山脈"
+      }
+    },
+    "938b4e2c-88d9-4637-bc00-e228920c9a78": {
+      "name": "Murder",
+      "mana_cost": "{1}{B}{B}",
+      "cmc": 3,
+      "type_line": "Instant",
+      "oracle_text": "Destroy target creature.",
+      "colors": [
+        "B"
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Asesinato",
+        "fr": "Homicide",
+        "de": "Mord",
+        "it": "Omicidio",
+        "pt-BR": "Homicídio",
+        "ja": "殺害",
+        "ko": "살인",
+        "ru": "Убийство",
+        "zh-Hans": "谋杀",
+        "zh-Hant": "謀殺"
+      }
+    },
+    "bc71ebf6-2056-41f7-be35-b2e5c34afa99": {
+      "name": "Plains",
+      "mana_cost": "",
+      "cmc": 0,
+      "type_line": "Basic Land — Plains",
+      "oracle_text": "({T}: Add {W}.)",
+      "colors": [],
+      "color_identity": [
+        "W"
+      ],
+      "produced_mana": [
+        "W"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Llanura",
+        "fr": "Plaine",
+        "de": "Ebene",
+        "it": "Pianura",
+        "pt-BR": "Planície",
+        "ja": "平地",
+        "ko": "들",
+        "ru": "Равнина",
+        "zh-Hans": "平原",
+        "zh-Hant": "平原"
+      }
+    },
+    "6d5dc34b-3eea-4b77-8db7-94bc30b14c4c": {
+      "name": "Rabid Bite",
+      "mana_cost": "{1}{G}",
+      "cmc": 2,
+      "type_line": "Sorcery",
+      "oracle_text": "Target creature you control deals damage equal to its power to target creature you don't control.",
+      "colors": [
+        "G"
+      ],
+      "color_identity": [
+        "G"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Mordisco rabioso",
+        "fr": "Morsure enragée",
+        "de": "Tollwütiger Biss",
+        "it": "Morso Rabbioso",
+        "pt-BR": "Mordida Rábica",
+        "ja": "狂気の一咬み",
+        "ko": "맹렬한 물어뜯기",
+        "ru": "Бешеный Укус",
+        "zh-Hans": "狂疾啃咬",
+        "zh-Hant": "狂疾啃咬"
+      }
+    },
+    "5b2364d7-a811-4595-a1b4-224c70555ffa": {
+      "name": "Raise the Alarm",
+      "mana_cost": "{1}{W}",
+      "cmc": 2,
+      "type_line": "Instant",
+      "oracle_text": "Create two 1/1 white Soldier creature tokens.",
+      "colors": [
+        "W"
+      ],
+      "color_identity": [
+        "W"
+      ],
+      "keywords": [],
+      "tokens": [
+        "eac25f12-6459-438c-a09e-93e23d2cf80d"
+      ],
+      "printed_names": {
+        "es": "Dar la alarma",
+        "fr": "Sonner l'alerte",
+        "de": "Alarmschlagen",
+        "it": "Dare l'Allarme",
+        "pt-BR": "Soar o Alarme",
+        "ja": "急報",
+        "ko": "경보 발동",
+        "ru": "Поднять Тревогу",
+        "zh-Hans": "扬起警报",
+        "zh-Hant": "揚起警報"
+      }
+    },
+    "711eea87-0fa3-46e0-a42b-fa5a86455f04": {
+      "name": "Shivan Dragon",
+      "mana_cost": "{4}{R}{R}",
+      "cmc": 6,
+      "type_line": "Creature — Dragon",
+      "oracle_text": "Flying\n{R}: This creature gets +1/+0 until end of turn.",
+      "power": "5",
+      "toughness": "5",
+      "colors": [
+        "R"
+      ],
+      "color_identity": [
+        "R"
+      ],
+      "keywords": [
+        "Flying"
+      ],
+      "printed_names": {
+        "es": "Dragón shivano",
+        "fr": "Dragon shivân",
+        "de": "Shivan-Drache",
+        "it": "Drago di Shivan",
+        "pt-BR": "Dragão de Shiv",
+        "ja": "シヴ山のドラゴン",
+        "ko": "시브의 용",
+        "ru": "Шиванский Дракон",
+        "zh-Hans": "西瓦巨龙",
+        "zh-Hant": "西瓦巨龍"
+      }
+    },
+    "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d": {
+      "name": "Shock",
+      "mana_cost": "{R}",
+      "cmc": 1,
+      "type_line": "Instant",
+      "oracle_text": "Shock deals 2 damage to any target.",
+      "colors": [
+        "R"
+      ],
+      "color_identity": [
+        "R"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Choque",
+        "fr": "Choc",
+        "de": "Schock",
+        "it": "Shock",
+        "pt-BR": "Choque",
+        "ja": "ショック",
+        "ko": "충격",
+        "ru": "Шок",
+        "zh-Hans": "电震",
+        "zh-Hant": "電震"
+      }
+    },
+    "eac25f12-6459-438c-a09e-93e23d2cf80d": {
+      "name": "Soldier",
+      "mana_cost": "",
+      "cmc": 0,
+      "type_line": "Token Creature — Soldier",
+      "oracle_text": "",
+      "power": "1",
+      "toughness": "1",
+      "colors": [
+        "W"
+      ],
+      "color_identity": [
+        "W"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": null,
+        "fr": null,
+        "de": null,
+        "it": null,
+        "pt-BR": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh-Hans": null,
+        "zh-Hant": null
+      }
+    },
+    "000d5588-5a4c-434e-988d-396632ade42c": {
+      "name": "Storm Crow",
+      "mana_cost": "{1}{U}",
+      "cmc": 2,
+      "type_line": "Creature — Bird",
+      "oracle_text": "Flying (This creature can't be blocked except by creatures with flying or reach.)",
+      "power": "1",
+      "toughness": "2",
+      "colors": [
+        "U"
+      ],
+      "color_identity": [
+        "U"
+      ],
+      "keywords": [
+        "Flying"
+      ],
+      "printed_names": {
+        "es": "Cuervo de la tempestad",
+        "fr": "Corbeau de l'orage",
+        "de": "Sturmkrähe",
+        "it": "Corvo delle Tempeste",
+        "pt-BR": "Corvo da Tempestade",
+        "ja": "嵐雲のカラス",
+        "ko": null,
+        "ru": "Вестник ненастья",
+        "zh-Hans": "暴风乌鸦",
+        "zh-Hant": null
+      }
+    },
+    "a8d31e2f-7b2e-4135-8074-9e6ef778bd80": {
+      "name": "Suntail Hawk",
+      "mana_cost": "{W}",
+      "cmc": 1,
+      "type_line": "Creature — Bird",
+      "oracle_text": "Flying",
+      "power": "1",
+      "toughness": "1",
+      "colors": [
+        "W"
+      ],
+      "color_identity": [
+        "W"
+      ],
+      "keywords": [
+        "Flying"
+      ],
+      "printed_names": {
+        "es": "Halcón colasol",
+        "fr": "Faucon mordoré",
+        "de": "Sonnenschwanz-Falke",
+        "it": "Falco Astrocoda",
+        "pt-BR": "Falcão da Cauda Solar",
+        "ja": "陽光尾の鷹",
+        "ko": "태양꼬리 매",
+        "ru": "Солнечный Ястреб",
+        "zh-Hans": "旭羽翔鹰",
+        "zh-Hant": "旭羽翔鷹"
+      }
+    },
+    "56719f6a-1a6c-4c0a-8d21-18f7d7350b68": {
+      "name": "Swamp",
+      "mana_cost": "",
+      "cmc": 0,
+      "type_line": "Basic Land — Swamp",
+      "oracle_text": "({T}: Add {B}.)",
+      "colors": [],
+      "color_identity": [
+        "B"
+      ],
+      "produced_mana": [
+        "B"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Pantano",
+        "fr": "Marais",
+        "de": "Sumpf",
+        "it": "Palude",
+        "pt-BR": "Pântano",
+        "ja": "沼",
+        "ko": "늪",
+        "ru": "Болото",
+        "zh-Hans": "沼泽",
+        "zh-Hant": "沼澤"
+      }
+    },
+    "d23329e2-4134-4e49-b9b6-5febef2bce31": {
+      "name": "Thundering Giant",
+      "mana_cost": "{3}{R}{R}",
+      "cmc": 5,
+      "type_line": "Creature — Giant",
+      "oracle_text": "Haste (This creature can attack and {T} as soon as it comes under your control.)",
+      "power": "4",
+      "toughness": "3",
+      "colors": [
+        "R"
+      ],
+      "color_identity": [
+        "R"
+      ],
+      "keywords": [
+        "Haste"
+      ],
+      "printed_names": {
+        "es": "Gigante descomunal",
+        "fr": "Géant fulminant",
+        "de": "Donnerriese",
+        "it": "Gigante Tonante",
+        "pt-BR": "Gigante Trovejante",
+        "ja": "轟きの巨人",
+        "ko": "천둥 거인",
+        "ru": "Громыхающий Гигант",
+        "zh-Hans": "雷动巨人",
+        "zh-Hant": "雷動巨人"
+      }
+    },
+    "d6ee6cc1-902d-4f56-afa5-6fa4813bfbbc": {
+      "name": "Typhoid Rats",
+      "mana_cost": "{B}",
+      "cmc": 1,
+      "type_line": "Creature — Rat",
+      "oracle_text": "Deathtouch (Any amount of damage this deals to a creature is enough to destroy it.)",
+      "power": "1",
+      "toughness": "1",
+      "colors": [
+        "B"
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "keywords": [
+        "Deathtouch"
+      ],
+      "printed_names": {
+        "es": "Ratas tifoideas",
+        "fr": "Rats typhoïdiens",
+        "de": "Typhusratten",
+        "it": "Ratti del Tifo",
+        "pt-BR": "Ratos Tifoides",
+        "ja": "チフス鼠",
+        "ko": "장티푸스 쥐떼",
+        "ru": "Тифозные Крысы",
+        "zh-Hans": "伤寒鼠",
+        "zh-Hant": "傷寒鼠"
+      }
+    },
+    "837182db-1bf3-4a2c-bd01-1af9d9873561": {
+      "name": "Unsummon",
+      "mana_cost": "{U}",
+      "cmc": 1,
+      "type_line": "Instant",
+      "oracle_text": "Return target creature to its owner's hand.",
+      "colors": [
+        "U"
+      ],
+      "color_identity": [
+        "U"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Anular invocación",
+        "fr": "Désinvocation",
+        "de": "Rückruf",
+        "it": "Controevocazione",
+        "pt-BR": "Esconjurar",
+        "ja": "送還",
+        "ko": "역소환",
+        "ru": "Отозвать",
+        "zh-Hans": "反召唤",
+        "zh-Hant": "反召喚"
+      }
+    },
+    "b753d7dd-4c6b-4472-a009-671572f927eb": {
+      "name": "Vampire Interloper",
+      "mana_cost": "{1}{B}",
+      "cmc": 2,
+      "type_line": "Creature — Vampire Scout",
+      "oracle_text": "Flying\nThis creature can't block.",
+      "power": "2",
+      "toughness": "1",
+      "colors": [
+        "B"
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "keywords": [
+        "Flying"
+      ],
+      "printed_names": {
+        "es": "Vampiro entrometido",
+        "fr": "Intrus vampire",
+        "de": "Vampirischer Eindringling",
+        "it": "Vampiro Intruso",
+        "pt-BR": "Vampiro Intruso",
+        "ja": "吸血鬼の侵入者",
+        "ko": "흡혈귀 난입자",
+        "ru": "Вампир-Нарушитель",
+        "zh-Hans": "迳闯吸血鬼",
+        "zh-Hant": "逕闖吸血鬼"
+      }
+    },
+    "49c7b7c6-c8dc-4871-9103-b057d2034c3e": {
+      "name": "Vampire Sovereign",
+      "mana_cost": "{3}{B}{B}",
+      "cmc": 5,
+      "type_line": "Creature — Vampire Noble",
+      "oracle_text": "Flying\nWhen this creature enters, target opponent loses 3 life and you gain 3 life.",
+      "power": "3",
+      "toughness": "4",
+      "colors": [
+        "B"
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "keywords": [
+        "Flying"
+      ],
+      "printed_names": {
+        "es": "Soberana vampira",
+        "fr": "Souveraine vampire",
+        "de": "Vampirische Monarchin",
+        "it": "Sovrana Vampira",
+        "pt-BR": "Soberana Vampira",
+        "ja": "吸血鬼の君主",
+        "ko": "흡혈귀 군주",
+        "ru": "Владычица Вампиров",
+        "zh-Hans": "吸血君王",
+        "zh-Hant": "吸血君王"
+      }
+    },
+    "5e78e6e0-60f0-4c3c-b8dd-bd673f5152b8": {
+      "name": "Viashino Pyromancer",
+      "mana_cost": "{1}{R}",
+      "cmc": 2,
+      "type_line": "Creature — Lizard Wizard",
+      "oracle_text": "When this creature enters, it deals 2 damage to target player or planeswalker.",
+      "power": "2",
+      "toughness": "1",
+      "colors": [
+        "R"
+      ],
+      "color_identity": [
+        "R"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Piromante viashino",
+        "fr": "Pyromancien viashino",
+        "de": "Viashino-Pyromagier",
+        "it": "Piromante Viashino",
+        "pt-BR": "Piromante Viashino",
+        "ja": "ヴィーアシーノの紅蓮術師",
+        "ko": "비아시노 화염술사",
+        "ru": "Виашино-Пиромант",
+        "zh-Hans": "舞火凡尔西诺",
+        "zh-Hant": "舞火凡爾西諾"
+      }
+    },
+    "fea95888-e16a-4209-9cd4-623f7f4d2f67": {
+      "name": "Walking Corpse",
+      "mana_cost": "{1}{B}",
+      "cmc": 2,
+      "type_line": "Creature — Zombie",
+      "oracle_text": "",
+      "power": "2",
+      "toughness": "2",
+      "colors": [
+        "B"
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "keywords": [],
+      "printed_names": {
+        "es": "Cadáver ambulante",
+        "fr": "Cadavre ambulant",
+        "de": "Wandelnde Leiche",
+        "it": "Cadavere Ambulante",
+        "pt-BR": "Cadáver Ambulante",
+        "ja": "歩く死骸",
+        "ko": "걸어다니는 시체",
+        "ru": "Ходячий Труп",
+        "zh-Hans": "行尸",
+        "zh-Hant": "行屍"
+      }
+    },
+    "d6ffdaf0-ac08-4de9-bbce-2eab2f86bcca": {
+      "name": "Wind Drake",
+      "mana_cost": "{2}{U}",
+      "cmc": 3,
+      "type_line": "Creature — Drake",
+      "oracle_text": "Flying",
+      "power": "2",
+      "toughness": "2",
+      "colors": [
+        "U"
+      ],
+      "color_identity": [
+        "U"
+      ],
+      "keywords": [
+        "Flying"
+      ],
+      "printed_names": {
+        "es": "Draco del viento",
+        "fr": "Drakôn des vents",
+        "de": "Windsceada",
+        "it": "Draghetto del Vento",
+        "pt-BR": "Dragonete do Vento",
+        "ja": "風のドレイク",
+        "ko": "바람의 드레이크",
+        "ru": "Ветряной Дрейк",
+        "zh-Hans": "风龙兽",
+        "zh-Hant": "風龍獸"
+      }
+    }
+  },
+  "printings": {
+    "be2326dd-78c9-46bb-a459-306602939a41": {
+      "oracle_id": "7744bae4-a8b7-44a5-9b4c-0048ad4cc448",
+      "name": "Air Elemental",
+      "set": "10e",
+      "collector_number": "64",
+      "artist": "Kev Walker",
+      "illustration_id": "75263648-0dd8-4b7f-a508-317e7db284ce",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/b/e/be2326dd-78c9-46bb-a459-306602939a41.jpg?1783943064"
+    },
+    "dac5c913-4eb5-4cfb-9c24-223f14f07064": {
+      "oracle_id": "a2daaf32-dbfe-4618-892e-0da24f63a44a",
+      "name": "Angel of Mercy",
+      "set": "p02",
+      "collector_number": "8",
+      "artist": "Melissa A. Benson",
+      "illustration_id": "fff6302b-dc54-4f17-8160-63e7602a7624",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/d/a/dac5c913-4eb5-4cfb-9c24-223f14f07064.jpg?1783946495"
+    },
+    "c0f5cb3f-c27d-4b35-930f-00d806393796": {
+      "oracle_id": "b3eb8f65-5eba-42a9-a1b4-4f37b14d03d9",
+      "name": "Attended Knight",
+      "set": "m13",
+      "collector_number": "5",
+      "artist": "Seb McKinnon",
+      "illustration_id": "da2d16d4-4113-41f6-a703-443b57146703",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/c/0/c0f5cb3f-c27d-4b35-930f-00d806393796.jpg?1783940521"
+    },
+    "03354b67-7df2-4b4b-a996-a37550e58561": {
+      "oracle_id": "2f5bf099-2e01-4e1c-9ebf-0ce0ac66939e",
+      "name": "Centaur Courser",
+      "set": "m10",
+      "collector_number": "172",
+      "artist": "Vance Kovacs",
+      "illustration_id": "a4cf897d-8da5-4d63-97dc-d717b4392acb",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/0/3/03354b67-7df2-4b4b-a996-a37550e58561.jpg?1783942365"
+    },
+    "e1f7a9a7-3679-4a18-a52a-e3a8ab16ad32": {
+      "oracle_id": "c650a7bc-e350-44a0-a698-d4a233d66156",
+      "name": "Child of Night",
+      "set": "m10",
+      "collector_number": "88",
+      "artist": "Ash Wood",
+      "illustration_id": "07caddf7-939c-4af3-9657-32f7d6a45ab3",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/1/e1f7a9a7-3679-4a18-a52a-e3a8ab16ad32.jpg?1783942385"
+    },
+    "e2111753-a930-403f-9d94-a86dfcb069da": {
+      "oracle_id": "09bd4e1c-9861-481f-80dc-4de955c8d3af",
+      "name": "Cloudkin Seer",
+      "set": "m20",
+      "collector_number": "54",
+      "artist": "Anastasia Ovchinnikova",
+      "illustration_id": "88b43b79-ffdf-40c3-8335-6a8d5ed0a98d",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/2/e2111753-a930-403f-9d94-a86dfcb069da.jpg?1783933012"
+    },
+    "76ac5b70-47db-4cdb-91e7-e5c18c42e516": {
+      "oracle_id": "08c7db90-c0cf-4482-b7ee-bb033e5996d2",
+      "name": "Colossal Dreadmaw",
+      "set": "xln",
+      "collector_number": "180",
+      "artist": "Jesper Ejsing",
+      "illustration_id": "1339de69-bb3d-4925-a3c3-fd44da310958",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/7/6/76ac5b70-47db-4cdb-91e7-e5c18c42e516.jpg?1783935730"
+    },
+    "6bda0b4b-ab5a-4d91-9dd1-7a5a145b67f5": {
+      "oracle_id": "b3b9a87d-cb95-435c-90b6-037406cab32e",
+      "name": "Elite Vanguard",
+      "set": "m10",
+      "collector_number": "9",
+      "artist": "Mark Tedin",
+      "illustration_id": "c48eaea4-ab7c-4554-81db-7d1bc09862a5",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/b/6bda0b4b-ab5a-4d91-9dd1-7a5a145b67f5.jpg?1783942403"
+    },
+    "32af9f41-89e2-4e7a-9fec-fffe79cae077": {
+      "oracle_id": "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+      "name": "Forest",
+      "set": "thb",
+      "collector_number": "254",
+      "artist": "Sam Burley",
+      "illustration_id": "095de962-8f6b-4b9e-9dc7-cb4d313e4fc6",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/3/2/32af9f41-89e2-4e7a-9fec-fffe79cae077.jpg?1783931507"
+    },
+    "1724ec5b-5437-4688-aa10-b327a0ae2654": {
+      "oracle_id": "382097b3-f753-493c-bde4-101c0538feb4",
+      "name": "Frost Breath",
+      "set": "m12",
+      "collector_number": "54",
+      "artist": "Mike Bierek",
+      "illustration_id": "8ab38aac-520e-42b0-b1c2-ffaec9744217",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/1/7/1724ec5b-5437-4688-aa10-b327a0ae2654.jpg?1783941093"
+    },
+    "1267597a-bbfe-4fb7-91b7-7fee371f0dfd": {
+      "oracle_id": "8422f1e0-00ca-4ffb-a6b2-e2c9f96d7f23",
+      "name": "Furnace Whelp",
+      "set": "ima",
+      "collector_number": "129",
+      "artist": "Shreya Shetty",
+      "illustration_id": "884d8ca0-0741-4314-9273-c864741c0fcc",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/1/2/1267597a-bbfe-4fb7-91b7-7fee371f0dfd.jpg?1783935529"
+    },
+    "863c9a10-d83f-415b-adf2-2d0f870410b2": {
+      "oracle_id": "32fc8fa7-7e0a-4d4e-85cf-2f98b3fc6ecf",
+      "name": "Garruk's Companion",
+      "set": "m11",
+      "collector_number": "176",
+      "artist": "Efrem Palacios",
+      "illustration_id": "d9dfdf76-e2a7-4aa5-846c-ea717fbdd793",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/6/863c9a10-d83f-415b-adf2-2d0f870410b2.jpg?1783941798"
+    },
+    "d4db271b-b7f2-4a12-b606-2215bab4ac17": {
+      "oracle_id": "5748ebf1-24e3-499d-ab7c-c2cebd462a24",
+      "name": "Giant Growth",
+      "set": "10e",
+      "collector_number": "266",
+      "artist": "Matt Cavotta",
+      "illustration_id": "ee1355e2-23a9-4cc5-9543-750100de724e",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/d/4/d4db271b-b7f2-4a12-b606-2215bab4ac17.jpg?1783943002"
+    },
+    "48a84e56-bed3-4f55-a41f-3aafa392ad16": {
+      "oracle_id": "e740ce2f-2134-473c-afa1-1b6d2d1e38ef",
+      "name": "Giant Spider",
+      "set": "gs1",
+      "collector_number": "27",
+      "artist": "Qiu De En",
+      "illustration_id": "63f62a23-c3cd-4144-8fb4-13e61cedb23a",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/8/48a84e56-bed3-4f55-a41f-3aafa392ad16.jpg?1783934626"
+    },
+    "961dec46-b96e-486c-939f-9c11aa75bd04": {
+      "oracle_id": "1a2030cc-d7ee-4059-b2d7-fb95ea8e267b",
+      "name": "Gravedigger",
+      "set": "7ed",
+      "collector_number": "139",
+      "artist": "James Bernardin",
+      "illustration_id": "a63099dd-09f9-4f45-a506-ec8ce50fdf3e",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/6/961dec46-b96e-486c-939f-9c11aa75bd04.jpg?1783945500"
+    },
+    "14c2be6a-9ca6-4d3a-8dd0-db4ea40799f8": {
+      "oracle_id": "342199e0-15b6-4824-83da-25caef2592b3",
+      "name": "Hill Giant",
+      "set": "10e",
+      "collector_number": "212",
+      "artist": "Kev Walker",
+      "illustration_id": "fd46160d-4dd0-4ab6-b452-cff004f5e6f2",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/1/4/14c2be6a-9ca6-4d3a-8dd0-db4ea40799f8.jpg?1783943018"
+    },
+    "acf7b664-3e75-4018-81f6-2a14ab59f258": {
+      "oracle_id": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+      "name": "Island",
+      "set": "thb",
+      "collector_number": "251",
+      "artist": "Sam Burley",
+      "illustration_id": "c26ac768-4205-46e9-b0f2-ae272520271c",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/a/c/acf7b664-3e75-4018-81f6-2a14ab59f258.jpg?1783931508"
+    },
+    "55f97b4c-42c7-4986-a150-0b8de11f0537": {
+      "oracle_id": "0ee14128-3bec-4b65-8ee4-619337d4ed45",
+      "name": "Leatherback Baloth",
+      "set": "wwk",
+      "collector_number": "107",
+      "artist": "Dave Kendall",
+      "illustration_id": "d9645a5a-7943-4815-85e6-3d0dd568eba9",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/5/55f97b4c-42c7-4986-a150-0b8de11f0537.jpg?1783942043"
+    },
+    "7d541125-bfb8-4f88-8bf3-ad7b6af7ad1d": {
+      "oracle_id": "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb",
+      "name": "Lightning Strike",
+      "set": "dmu",
+      "collector_number": "137",
+      "artist": "Marta Nael",
+      "illustration_id": "dc392a37-e68d-4e3f-bea6-63a6612bdb9d",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/7/d/7d541125-bfb8-4f88-8bf3-ad7b6af7ad1d.jpg?1783921313"
+    },
+    "928d4250-c379-4134-a263-7811c80a8760": {
+      "oracle_id": "57f0f55d-4cf9-4a35-96dd-05c24c2a9a4f",
+      "name": "Loxodon Line Breaker",
+      "set": "m19",
+      "collector_number": "24",
+      "artist": "Jesper Ejsing",
+      "illustration_id": "697cf5f5-a061-496a-ae9e-76a02c497f90",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/2/928d4250-c379-4134-a263-7811c80a8760.jpg?1783934603"
+    },
+    "0d98f0c4-021a-407a-8b0c-5500d804f959": {
+      "oracle_id": "12654457-3aae-4046-a976-8e41c3f78927",
+      "name": "Mist Raven",
+      "set": "avr",
+      "collector_number": "67",
+      "artist": "John Avon",
+      "illustration_id": "e245e391-9f34-4dc9-a044-9873c2591f54",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/0/d/0d98f0c4-021a-407a-8b0c-5500d804f959.jpg?1783940716"
+    },
+    "53fb7b99-9e47-46a6-9c8a-88e28b5197f1": {
+      "oracle_id": "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+      "name": "Mountain",
+      "set": "thb",
+      "collector_number": "253",
+      "artist": "Sam Burley",
+      "illustration_id": "99cf3937-e565-44e9-af68-c50acc497c67",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/3/53fb7b99-9e47-46a6-9c8a-88e28b5197f1.jpg?1783931511"
+    },
+    "bdef7fea-2bd0-42a2-96f6-6def18bd7f0c": {
+      "oracle_id": "938b4e2c-88d9-4637-bc00-e228920c9a78",
+      "name": "Murder",
+      "set": "clb",
+      "collector_number": "134",
+      "artist": "David Astruga",
+      "illustration_id": "ffbbe3db-e53e-4ec1-8a3d-ce7463a57bea",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/b/d/bdef7fea-2bd0-42a2-96f6-6def18bd7f0c.jpg?1783922760"
+    },
+    "a9891b7b-fc52-470c-9f74-292ae665f378": {
+      "oracle_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+      "name": "Plains",
+      "set": "thb",
+      "collector_number": "250",
+      "artist": "Sam Burley",
+      "illustration_id": "a4437da7-3417-4183-a052-58e67e993e63",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/a/9/a9891b7b-fc52-470c-9f74-292ae665f378.jpg?1783931510"
+    },
+    "2f573622-877b-4d21-adfc-40a32b7c2e6d": {
+      "oracle_id": "6d5dc34b-3eea-4b77-8db7-94bc30b14c4c",
+      "name": "Rabid Bite",
+      "set": "soi",
+      "collector_number": "223",
+      "artist": "Karl Kopinski",
+      "illustration_id": "20071e2c-f2e1-46a9-9036-2bed17ac0622",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/f/2f573622-877b-4d21-adfc-40a32b7c2e6d.jpg?1783937725"
+    },
+    "81d3e5c5-6531-48e7-9dd6-2db519dd61b1": {
+      "oracle_id": "5b2364d7-a811-4595-a1b4-224c70555ffa",
+      "name": "Raise the Alarm",
+      "set": "j25",
+      "collector_number": "101",
+      "artist": "Slawomir Maniak",
+      "illustration_id": "ef86698c-17aa-4ded-9fa6-240975ca17b8",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/1/81d3e5c5-6531-48e7-9dd6-2db519dd61b1.jpg?1783908838"
+    },
+    "7fec2b71-8fa9-4818-9c4f-5d2dcd2af495": {
+      "oracle_id": "711eea87-0fa3-46e0-a42b-fa5a86455f04",
+      "name": "Shivan Dragon",
+      "set": "7ed",
+      "collector_number": "218",
+      "artist": "Donato Giancola",
+      "illustration_id": "2f2cebbc-9458-47b8-b3d4-b2ddb06ad6a6",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/7/f/7fec2b71-8fa9-4818-9c4f-5d2dcd2af495.jpg?1783945446"
+    },
+    "60eeb025-704c-4a82-90b2-f91202ae30d9": {
+      "oracle_id": "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+      "name": "Shock",
+      "set": "sta",
+      "collector_number": "44",
+      "artist": "Dominik Mayer",
+      "illustration_id": "9dfe6314-0fc7-4b7e-b78e-9e77371b927c",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/0/60eeb025-704c-4a82-90b2-f91202ae30d9.jpg?1783927428"
+    },
+    "f9b56129-17a2-4512-a4d6-34779224473f": {
+      "oracle_id": "eac25f12-6459-438c-a09e-93e23d2cf80d",
+      "name": "Soldier",
+      "set": "tdom",
+      "collector_number": "3",
+      "artist": "Jakub Kasper",
+      "illustration_id": "16f4d8b3-5096-46a0-8513-7431eb7c108e",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/f/9/f9b56129-17a2-4512-a4d6-34779224473f.jpg?1783934932"
+    },
+    "dfe87b59-b456-4532-a695-0dea3110d878": {
+      "oracle_id": "000d5588-5a4c-434e-988d-396632ade42c",
+      "name": "Storm Crow",
+      "set": "por",
+      "collector_number": "69",
+      "artist": "Una Fricker",
+      "illustration_id": "e3afc26c-9b85-44a9-ab94-04d7a6ff4f48",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/d/f/dfe87b59-b456-4532-a695-0dea3110d878.jpg?1783946835"
+    },
+    "5fbdae0b-b4aa-40ff-9017-b4349bd6b627": {
+      "oracle_id": "a8d31e2f-7b2e-4135-8074-9e6ef778bd80",
+      "name": "Suntail Hawk",
+      "set": "jud",
+      "collector_number": "28",
+      "artist": "Heather Hudson",
+      "illustration_id": "f0a01511-ee22-497d-8ba9-40d10bbd827a",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/f/5fbdae0b-b4aa-40ff-9017-b4349bd6b627.jpg?1783945131"
+    },
+    "02cb5cfd-018e-4c5e-bef1-166262aa5f1d": {
+      "oracle_id": "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+      "name": "Swamp",
+      "set": "thb",
+      "collector_number": "252",
+      "artist": "Sam Burley",
+      "illustration_id": "dac0a0bf-3d8e-426a-bdae-f9a54c2d7a0f",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/0/2/02cb5cfd-018e-4c5e-bef1-166262aa5f1d.jpg?1783931508"
+    },
+    "98afd54f-2f86-4694-a688-ce3dcefccdbc": {
+      "oracle_id": "d23329e2-4134-4e49-b9b6-5febef2bce31",
+      "name": "Thundering Giant",
+      "set": "usg",
+      "collector_number": "221",
+      "artist": "Mark Zug",
+      "illustration_id": "bc8872b2-3cb7-46b8-b28f-a1203c8e55f7",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/8/98afd54f-2f86-4694-a688-ce3dcefccdbc.jpg?1783946323"
+    },
+    "4490ce65-c73a-4809-abd1-ccc3175bd2a4": {
+      "oracle_id": "d6ee6cc1-902d-4f56-afa5-6fa4813bfbbc",
+      "name": "Typhoid Rats",
+      "set": "isd",
+      "collector_number": "120",
+      "artist": "Kev Walker",
+      "illustration_id": "0f0baebf-b9f2-4982-9e66-e04f58096226",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/4/4490ce65-c73a-4809-abd1-ccc3175bd2a4.jpg?1783940948"
+    },
+    "ddad9f16-52d5-49de-82b0-b1a5294a9c44": {
+      "oracle_id": "837182db-1bf3-4a2c-bd01-1af9d9873561",
+      "name": "Unsummon",
+      "set": "fra",
+      "collector_number": "46",
+      "artist": "Ioannis Fiore",
+      "illustration_id": "9cea9c88-a1b2-450b-837e-551f14b62d52",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/d/d/ddad9f16-52d5-49de-82b0-b1a5294a9c44.jpg?1789556722"
+    },
+    "48105c2e-ee36-4117-b56b-3440298da995": {
+      "oracle_id": "b753d7dd-4c6b-4472-a009-671572f927eb",
+      "name": "Vampire Interloper",
+      "set": "isd",
+      "collector_number": "123",
+      "artist": "James Ryman",
+      "illustration_id": "d699980f-d4b1-4d39-b7d9-d168c63e352d",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/8/48105c2e-ee36-4117-b56b-3440298da995.jpg?1783940947"
+    },
+    "ee338221-ead9-4b89-8b0c-12745c4ca13d": {
+      "oracle_id": "49c7b7c6-c8dc-4871-9103-b057d2034c3e",
+      "name": "Vampire Sovereign",
+      "set": "m19",
+      "collector_number": "125",
+      "artist": "Volkan Baǵa",
+      "illustration_id": "97d4d1de-ede1-43f7-b8b7-ce15483a281f",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/e/ee338221-ead9-4b89-8b0c-12745c4ca13d.jpg?1783934560"
+    },
+    "a82fdb2f-b199-44ff-9615-90fc074cb8b0": {
+      "oracle_id": "5e78e6e0-60f0-4c3c-b8dd-bd673f5152b8",
+      "name": "Viashino Pyromancer",
+      "set": "m19",
+      "collector_number": "166",
+      "artist": "Jesper Ejsing",
+      "illustration_id": "2842b50f-0a27-4c08-bdf0-0a5eda346ec3",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/a/8/a82fdb2f-b199-44ff-9615-90fc074cb8b0.jpg?1783934543"
+    },
+    "8e033384-3334-4082-9541-f2443d3bc424": {
+      "oracle_id": "fea95888-e16a-4209-9cd4-623f7f4d2f67",
+      "name": "Walking Corpse",
+      "set": "isd",
+      "collector_number": "126",
+      "artist": "Igor Kieryluk",
+      "illustration_id": "3dd81e81-dec9-4c30-a601-ed13985b8bd0",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/e/8e033384-3334-4082-9541-f2443d3bc424.jpg?1783940945"
+    },
+    "5e227a63-abea-494e-9d66-6ff0a3da14ca": {
+      "oracle_id": "d6ffdaf0-ac08-4de9-bbce-2eab2f86bcca",
+      "name": "Wind Drake",
+      "set": "kld",
+      "collector_number": "70",
+      "artist": "Todd Lockwood",
+      "illustration_id": "c53f3c65-a8f4-44d5-a18c-299b4f68ada0",
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/e/5e227a63-abea-494e-9d66-6ff0a3da14ca.jpg?1783937211"
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "version": 2,
+  "keywords": [
+    {
+      "id": "flying",
+      "icon": "flying",
+      "patterns": [
+        "flying"
+      ]
+    },
+    {
+      "id": "reach",
+      "icon": "reach",
+      "patterns": [
+        "reach"
+      ]
+    },
+    {
+      "id": "first_strike",
+      "icon": "first_strike",
+      "patterns": [
+        "first strike"
+      ]
+    },
+    {
+      "id": "deathtouch",
+      "icon": "deathtouch",
+      "patterns": [
+        "deathtouch"
+      ]
+    },
+    {
+      "id": "lifelink",
+      "icon": "lifelink",
+      "patterns": [
+        "lifelink"
+      ]
+    },
+    {
+      "id": "trample",
+      "icon": "trample",
+      "patterns": [
+        "trample"
+      ]
+    },
+    {
+      "id": "haste",
+      "icon": "haste",
+      "patterns": [
+        "haste"
+      ]
+    },
+    {
+      "id": "cant_block",
+      "icon": "cant_block",
+      "sentence": true,
+      "patterns": [
+        "this creature can't block"
+      ]
+    }
+  ],
+  "type_icons": {
+    "land": "land",
+    "instant": "instant",
+    "sorcery": "sorcery",
+    "creature": "creature"
+  },
+  "types": {
+    "object": [
+      {
+        "id": "card_type",
+        "patterns": [
+          "{kind:card_type}"
+        ]
+      },
+      {
+        "id": "card",
+        "patterns": [
+          "card",
+          {
+            "text": "cards",
+            "plural": true
+          }
+        ]
+      },
+      {
+        "id": "player",
+        "patterns": [
+          "player",
+          {
+            "text": "players",
+            "plural": true
+          }
+        ],
+        "icon": "player"
+      },
+      {
+        "id": "opponent",
+        "patterns": [
+          "opponent",
+          {
+            "text": "opponents",
+            "plural": true
+          }
+        ],
+        "icon": "player"
+      }
+    ],
+    "adjective": [
+      {
+        "id": "type",
+        "patterns": [
+          "{kind:card_type+}"
+        ]
+      }
+    ],
+    "filter": [
+      {
+        "id": "you_control",
+        "patterns": [
+          "you control"
+        ]
+      },
+      {
+        "id": "you_dont_control",
+        "patterns": [
+          "you don't control"
+        ]
+      }
+    ],
+    "phrase": [
+      {
+        "id": "phrase",
+        "patterns": [
+          "{pre:adjective*} {what:object+} {post:filter*}"
+        ]
+      }
+    ],
+    "self": [
+      {
+        "id": "name",
+        "patterns": [
+          "~"
+        ],
+        "icon": "self"
+      },
+      {
+        "id": "this",
+        "patterns": [
+          "this {what:object}"
+        ],
+        "icon": "self"
+      }
+    ],
+    "target": [
+      {
+        "id": "any_target",
+        "patterns": [
+          "any target"
+        ],
+        "covers": [
+          "creature",
+          "player",
+          "planeswalker",
+          "battle"
+        ]
+      },
+      {
+        "id": "target",
+        "patterns": [
+          "target {thing:phrase}"
+        ]
+      },
+      {
+        "id": "up_to",
+        "patterns": [
+          "up to {n:number} target {thing:phrase}"
+        ]
+      }
+    ],
+    "who": [
+      {
+        "id": "target",
+        "patterns": [
+          "{who:target}"
+        ]
+      },
+      {
+        "id": "self",
+        "patterns": [
+          "{who:self}"
+        ]
+      },
+      {
+        "id": "it",
+        "patterns": [
+          "it"
+        ]
+      },
+      {
+        "id": "they",
+        "plural": true,
+        "patterns": [
+          "those creatures"
+        ]
+      },
+      {
+        "id": "you",
+        "plural": true,
+        "patterns": [
+          "you"
+        ]
+      }
+    ],
+    "duration": [
+      {
+        "id": "until_end_of_turn",
+        "patterns": [
+          "until end of turn"
+        ]
+      }
+    ]
+  },
+  "triggers": [
+    {
+      "id": "enters",
+      "patterns": [
+        "when {who:self} enters"
+      ]
+    }
+  ],
+  "costs": [],
+  "frames": [
+    {
+      "id": "may",
+      "patterns": [
+        "you may {text:effect}"
+      ]
+    }
+  ],
+  "lands": {
+    "id": "land_mana",
+    "icon": "land",
+    "params": [
+      "n",
+      "mana",
+      "color"
+    ]
+  },
+  "abilities": [
+    {
+      "id": "zap",
+      "icon": "zap",
+      "patterns": [
+        "{src:who} deals {n:number} damage to {to:who}."
+      ]
+    },
+    {
+      "id": "destroy",
+      "icon": "destroy",
+      "patterns": [
+        "destroy {who:who}."
+      ]
+    },
+    {
+      "id": "bite",
+      "icon": "bite",
+      "patterns": [
+        "{src:who} deals damage equal to its power to {to:who}."
+      ]
+    },
+    {
+      "id": "bounce",
+      "icon": "bounce",
+      "patterns": [
+        "return {who:who} to {who|its owner's hand|their owners' hands}."
+      ]
+    },
+    {
+      "id": "tap",
+      "patterns": [
+        "tap {who:who}."
+      ]
+    },
+    {
+      "id": "freeze",
+      "icon": "freeze",
+      "patterns": [
+        "{who:who} {who|doesn't|don't} untap during {who|its|their} controller's next untap step."
+      ]
+    },
+    {
+      "id": "pump",
+      "icon": "grow",
+      "patterns": [
+        "{who:who} {who|gets|get} {mod:pt} {dur:duration?}."
+      ]
+    },
+    {
+      "id": "draw",
+      "icon": "draw",
+      "patterns": [
+        "draw {n:number} {n|card|cards}."
+      ]
+    },
+    {
+      "id": "gain_life",
+      "icon": "heal",
+      "patterns": [
+        "{who:who} {who|gains|gain} {n:number} life."
+      ]
+    },
+    {
+      "id": "drain",
+      "icon": "drain",
+      "patterns": [
+        "{who:who} {who|loses|lose} {n:number} life and you gain {gain:number} life."
+      ]
+    },
+    {
+      "id": "tokens",
+      "icon": "soldier",
+      "patterns": [
+        "create {n:number} {power:number}/{toughness:number} {color:color} {token:subtype} creature {n|token|tokens}."
+      ]
+    },
+    {
+      "id": "dig_up",
+      "icon": "dig_up",
+      "patterns": [
+        "return {what:target} from your graveyard to your hand."
+      ]
+    },
+    {
+      "id": "fire_breath",
+      "icon": "fire_breath",
+      "patterns": [
+        "{mana:mana}: {who:self} gets +{n:number}/+0 until end of turn."
+      ]
+    }
+  ]
+}

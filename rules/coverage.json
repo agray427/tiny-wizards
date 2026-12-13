@@ -1,0 +1,1895 @@
+{
+ "phrasebook": "f45d036e",
+ "source": "oracle-cards-20261213100209.jsonl.gz",
+ "pool": {
+  "cards": 9951,
+  "lines": 13542
+ },
+ "covered": {
+  "cards": 990,
+  "lines": 2531
+ },
+ "rules": {
+  "ability: create {n:number} {power:number}/{toughness:number} {color:color} {token:subtype} creature {n|token|tokens}.": 65,
+  "ability: destroy {who:who}.": 185,
+  "ability: draw {n:number} {n|card|cards}.": 276,
+  "ability: return {what:target} from your graveyard to your hand.": 60,
+  "ability: return {who:who} to {who|its owner's hand|their owners' hands}.": 40,
+  "ability: tap {who:who}.": 31,
+  "ability: {mana:mana}: {who:self} gets +{n:number}/+0 until end of turn.": 63,
+  "ability: {src:who} deals damage equal to its power to {to:who}.": 10,
+  "ability: {src:who} deals {n:number} damage to {to:who}.": 175,
+  "ability: {who:who} {who|doesn't|don't} untap during {who|its|their} controller's next untap step.": 7,
+  "ability: {who:who} {who|gains|gain} {n:number} life.": 137,
+  "ability: {who:who} {who|gets|get} {mod:pt} {dur:duration?}.": 164,
+  "ability: {who:who} {who|loses|lose} {n:number} life and you gain {gain:number} life.": 10,
+  "adjective: type": 56,
+  "card_type: artifact": 100,
+  "card_type: battle": 1,
+  "card_type: creature": 1251,
+  "card_type: enchantment": 89,
+  "card_type: instant": 11,
+  "card_type: land": 56,
+  "card_type: planeswalker": 52,
+  "card_type: sorcery": 13,
+  "color: b": 7,
+  "color: c": 1,
+  "color: g": 16,
+  "color: r": 20,
+  "color: u": 1,
+  "color: w": 20,
+  "duration: until_end_of_turn": 164,
+  "filter: you_control": 25,
+  "filter: you_dont_control": 8,
+  "frame: you may {text:effect}": 28,
+  "keyword: deathtouch": 71,
+  "keyword: first strike": 107,
+  "keyword: flying": 983,
+  "keyword: haste": 144,
+  "keyword: lifelink": 76,
+  "keyword: reach": 127,
+  "keyword: this creature can't block": 34,
+  "keyword: trample": 210,
+  "object: card": 60,
+  "object: card_type": 1379,
+  "object: opponent": 10,
+  "object: player": 25,
+  "phrase: phrase": 589,
+  "self: name": 168,
+  "self: this": 940,
+  "subtype: beast": 2,
+  "subtype: cat": 2,
+  "subtype: citizen": 1,
+  "subtype: devil": 3,
+  "subtype: dog": 1,
+  "subtype: elemental": 2,
+  "subtype: giant": 1,
+  "subtype: goblin": 13,
+  "subtype: gremlin": 1,
+  "subtype: human": 4,
+  "subtype: illusion": 1,
+  "subtype: knight": 2,
+  "subtype: ooze": 2,
+  "subtype: rabbit": 1,
+  "subtype: saproling": 5,
+  "subtype: serf": 1,
+  "subtype: sliver": 1,
+  "subtype: snake": 2,
+  "subtype: soldier": 7,
+  "subtype: spirit": 1,
+  "subtype: warrior": 2,
+  "subtype: wolf": 4,
+  "subtype: zombie": 6,
+  "target: any_target": 72,
+  "target: target": 555,
+  "target: up_to": 34,
+  "trigger: when {who:self} enters": 890,
+  "who: it": 32,
+  "who: self": 157,
+  "who: target": 600,
+  "who: they": 5,
+  "who: you": 134
+ },
+ "next": [
+  {
+   "shape": "enchant creature",
+   "cards": 432,
+   "examples": [
+    "Abzan Runemark",
+    "Aether Tunnel",
+    "Agoraphobia"
+   ]
+  },
+  {
+   "shape": "flash",
+   "cards": 189,
+   "examples": [
+    "Affa Guard Hound",
+    "Alms Collector",
+    "Ambush Gigapede"
+   ]
+  },
+  {
+   "shape": "defender",
+   "cards": 131,
+   "examples": [
+    "Academy Wall",
+    "Ageless Sentinels",
+    "Alabaster Wall"
+   ]
+  },
+  {
+   "shape": "vigilance",
+   "cards": 107,
+   "examples": [
+    "Affa Protector",
+    "Akroan Phalanx",
+    "Alaborn Grenadier"
+   ]
+  },
+  {
+   "shape": "choose {n} -",
+   "cards": 98,
+   "examples": [
+    "Abrade",
+    "Active Volcano",
+    "Aether Shockwave"
+   ]
+  },
+  {
+   "shape": "enchanted creature gets {n}/{n}.",
+   "cards": 92,
+   "examples": [
+    "Abzan Runemark",
+    "Agoraphobia",
+    "Ancestral Vengeance"
+   ]
+  },
+  {
+   "shape": "{mana}: this creature gets {n}/{n} until end of turn.",
+   "cards": 90,
+   "examples": [
+    "Almighty Brushwagg",
+    "Andradite Leech",
+    "Anointed Chorister"
+   ]
+  },
+  {
+   "shape": "enchant land",
+   "cards": 55,
+   "examples": [
+    "Abundant Growth",
+    "Animal Boneyard",
+    "Annex"
+   ]
+  },
+  {
+   "shape": "{mana}: add {mana}.",
+   "cards": 33,
+   "examples": [
+    "Agent of Stromgald",
+    "Avacyn's Pilgrim",
+    "Bog Initiate"
+   ]
+  },
+  {
+   "shape": "as an additional cost to cast this spell, sacrifice a creature.",
+   "cards": 29,
+   "examples": [
+    "Altar's Reap",
+    "Blood Divination",
+    "Bone Splinters"
+   ]
+  },
+  {
+   "shape": "flying, vigilance",
+   "cards": 29,
+   "examples": [
+    "Abbey Griffin",
+    "Alabaster Kirin",
+    "Angel of Light"
+   ]
+  },
+  {
+   "shape": "draw a card at the beginning of the next turn's upkeep.",
+   "cards": 26,
+   "examples": [
+    "Balduvian Rage",
+    "Blessed Wine",
+    "Bone Harvest"
+   ]
+  },
+  {
+   "shape": "{mana}, {mana}: tap target creature.",
+   "cards": 24,
+   "examples": [
+    "Akroan Jailer",
+    "Akroan Mastiff",
+    "Arashin Sunshield"
+   ]
+  },
+  {
+   "shape": "this creature can block only creatures with flying.",
+   "cards": 22,
+   "examples": [
+    "Battlefield Percher",
+    "Belbe's Percher",
+    "Cloud Djinn"
+   ]
+  },
+  {
+   "shape": "this creature can't be blocked.",
+   "cards": 22,
+   "examples": [
+    "Azorius Herald",
+    "Cephalid Pathmage",
+    "Covert Operative"
+   ]
+  },
+  {
+   "shape": "this spell can't be countered.",
+   "cards": 22,
+   "examples": [
+    "Combust",
+    "Frenzied Baloth",
+    "Fry"
+   ]
+  },
+  {
+   "shape": "creatures you control get {n}/{n} until end of turn.",
+   "cards": 21,
+   "examples": [
+    "Banners Raised",
+    "Bar the Door",
+    "Burn Bright"
+   ]
+  },
+  {
+   "shape": "when this aura enters, draw a card.",
+   "cards": 21,
+   "examples": [
+    "Abundant Growth",
+    "Angelic Gift",
+    "Cartouche of Knowledge"
+   ]
+  },
+  {
+   "shape": "counter target spell.",
+   "cards": 20,
+   "examples": [
+    "Abjure",
+    "Brush Off",
+    "Cancel"
+   ]
+  },
+  {
+   "shape": "double strike",
+   "cards": 20,
+   "examples": [
+    "Arashin Foremost",
+    "Avenging Huntbonder",
+    "Boldwyr Aggressor"
+   ]
+  },
+  {
+   "shape": "{mana}: add {n} mana of any color.",
+   "cards": 20,
+   "examples": [
+    "Accomplished Alchemist",
+    "Arbor Adherent",
+    "Birds of Paradise"
+   ]
+  },
+  {
+   "shape": "enchant player",
+   "cards": 19,
+   "examples": [
+    "Curse of Clinging Webs",
+    "Curse of Conformity",
+    "Curse of Death's Hold"
+   ]
+  },
+  {
+   "shape": "enchanted creature doesn't untap during its controller's untap step.",
+   "cards": 19,
+   "examples": [
+    "Bonds of Quicksilver",
+    "Capture Sphere",
+    "Castaway's Despair"
+   ]
+  },
+  {
+   "shape": "this creature enters with {n} {n}/{n} counters on it.",
+   "cards": 18,
+   "examples": [
+    "Anthroplasm",
+    "Carnifex Demon",
+    "Feral Hydra"
+   ]
+  },
+  {
+   "shape": "{mana}: this creature deals {n} damage to any target.",
+   "cards": 17,
+   "examples": [
+    "Cunning Sparkmage",
+    "Flamekin Spitfire",
+    "Frostwielder"
+   ]
+  },
+  {
+   "shape": "landfall - whenever a land you control enters, this creature gets {n}/{n} until end of turn.",
+   "cards": 16,
+   "examples": [
+    "Akoum Hellhound",
+    "Canopy Baloth",
+    "Hagra Crocodile"
+   ]
+  },
+  {
+   "shape": "this creature attacks each combat if able.",
+   "cards": 16,
+   "examples": [
+    "Ashen Monstrosity",
+    "Berserkers of Blood Ridge",
+    "Bloodcrazed Neonate"
+   ]
+  },
+  {
+   "shape": "this creature enters tapped.",
+   "cards": 16,
+   "examples": [
+    "Brackish Trudge",
+    "Carrion Crow",
+    "Crooked Custodian"
+   ]
+  },
+  {
+   "shape": "whenever this creature attacks, it gets {n}/{n} until end of turn.",
+   "cards": 16,
+   "examples": [
+    "Benalish Veteran",
+    "Borderland Marauder",
+    "Bramble Creeper"
+   ]
+  },
+  {
+   "shape": "{mana}, {mana}: target creature gets {n}/{n} until end of turn.",
+   "cards": 16,
+   "examples": [
+    "Ana Disciple",
+    "Aquus Steed",
+    "Armorer Guildmage"
+   ]
+  },
+  {
+   "shape": "{mana}: target creature gets {n}/{n} until end of turn.",
+   "cards": 16,
+   "examples": [
+    "Captive Flame",
+    "Devotee of Strength",
+    "Disciple of Tevesh Szat"
+   ]
+  },
+  {
+   "shape": "{mana}: this creature gets {n}/{n} until end of turn. activate only once each turn.",
+   "cards": 16,
+   "examples": [
+    "Azimaet Drake",
+    "Darkthicket Wolf",
+    "Drake Hatchling"
+   ]
+  },
+  {
+   "shape": "target creature gets {n}/{n} and gains trample until end of turn.",
+   "cards": 15,
+   "examples": [
+    "Awaken the Bear",
+    "Bestow Greatness",
+    "Brute Strength"
+   ]
+  },
+  {
+   "shape": "when this creature dies, draw a card.",
+   "cards": 15,
+   "examples": [
+    "Darkslick Drake",
+    "Exultant Cultist",
+    "Feral Prowler"
+   ]
+  },
+  {
+   "shape": "when this creature enters, choose {n} -",
+   "cards": 15,
+   "examples": [
+    "Apothecary Stomper",
+    "Aven Surveyor",
+    "Deceiver Exarch"
+   ]
+  },
+  {
+   "shape": "{mana}: creatures you control get {n}/{n} until end of turn.",
+   "cards": 15,
+   "examples": [
+    "Akroan Phalanx",
+    "Ambush Paratrooper",
+    "Bearer of Glory"
+   ]
+  },
+  {
+   "shape": "{mana}: prevent the next {n} damage that would be dealt to any target this turn.",
+   "cards": 15,
+   "examples": [
+    "Alabaster Wall",
+    "Aven Redeemer",
+    "Barrenton Medic"
+   ]
+  },
+  {
+   "shape": "{mana}: return this aura to its owner's hand.",
+   "cards": 14,
+   "examples": [
+    "Agoraphobia",
+    "Cage of Hands",
+    "Conviction"
+   ]
+  },
+  {
+   "shape": "counter target spell unless its controller pays {mana}.",
+   "cards": 13,
+   "examples": [
+    "Clash of Wills",
+    "Convolute",
+    "Daze"
+   ]
+  },
+  {
+   "shape": "enchanted creature can't attack or block.",
+   "cards": 13,
+   "examples": [
+    "Bound in Silence",
+    "Cage of Hands",
+    "Caught in the Brights"
+   ]
+  },
+  {
+   "shape": "enchanted creature has flying.",
+   "cards": 13,
+   "examples": [
+    "Air Bladder",
+    "Angelic Gift",
+    "Buoyancy"
+   ]
+  },
+  {
+   "shape": "target creature gets {n}/{n} and gains first strike until end of turn.",
+   "cards": 13,
+   "examples": [
+    "Fit of Rage",
+    "Guided Strike",
+    "Interjection"
+   ]
+  },
+  {
+   "shape": "you control enchanted creature.",
+   "cards": 13,
+   "examples": [
+    "Biting Tether",
+    "Control Magic",
+    "Duskmourn's Domination"
+   ]
+  },
+  {
+   "shape": "choose {n} or both -",
+   "cards": 12,
+   "examples": [
+    "Crush Contraband",
+    "Dawn to Dusk",
+    "Fissure Vent"
+   ]
+  },
+  {
+   "shape": "enchanted creature gets {n}/{n} and has flying.",
+   "cards": 12,
+   "examples": [
+    "Arcane Flight",
+    "Cartouche of Knowledge",
+    "Feather of Flight"
+   ]
+  },
+  {
+   "shape": "when this creature becomes the target of a spell or ability, sacrifice it.",
+   "cards": 12,
+   "examples": [
+    "Frost Walker",
+    "Gossamer Phantasm",
+    "Illusionary Servant"
+   ]
+  },
+  {
+   "shape": "all creatures get {n}/{n} until end of turn.",
+   "cards": 11,
+   "examples": [
+    "Flowstone Slide",
+    "Hell Swarm",
+    "Infest"
+   ]
+  },
+  {
+   "shape": "at the beginning of your upkeep, sacrifice this creature unless you pay {mana}.",
+   "cards": 11,
+   "examples": [
+    "Darba",
+    "Hungry Mist",
+    "Junún Efreet"
+   ]
+  },
+  {
+   "shape": "defender, flying",
+   "cards": 11,
+   "examples": [
+    "Flumph",
+    "Gomazoa",
+    "Guard Gomazoa"
+   ]
+  },
+  {
+   "shape": "enchant creature you control",
+   "cards": 11,
+   "examples": [
+    "Aspect of Lamprey",
+    "Bloodfire Infusion",
+    "Cartouche of Ambition"
+   ]
+  },
+  {
+   "shape": "this creature can't attack unless defending player controls an island.",
+   "cards": 11,
+   "examples": [
+    "Armored Galleon",
+    "Dandân",
+    "Deep-Sea Serpent"
+   ]
+  },
+  {
+   "shape": "when this aura enters, tap enchanted creature.",
+   "cards": 11,
+   "examples": [
+    "Blossombind",
+    "Capture Sphere",
+    "Castaway's Despair"
+   ]
+  },
+  {
+   "shape": "{mana}, {mana}: draw a card, then discard a card.",
+   "cards": 11,
+   "examples": [
+    "Bloodfire Mentor",
+    "Dragonborn Looter",
+    "Erratic Visionary"
+   ]
+  },
+  {
+   "shape": "{mana}: enchanted creature gets {n}/{n} until end of turn.",
+   "cards": 11,
+   "examples": [
+    "Armor of Faith",
+    "Blessing",
+    "Crown of Flames"
+   ]
+  },
+  {
+   "shape": "{mana}: this creature gains deathtouch until end of turn.",
+   "cards": 11,
+   "examples": [
+    "Battlefly Swarm",
+    "Death-Hood Cobra",
+    "Fetid Imp"
+   ]
+  },
+  {
+   "shape": "{mana}: this creature gains flying until end of turn.",
+   "cards": 11,
+   "examples": [
+    "Goblin Balloon Brigade",
+    "Ironclaw Buzzardiers",
+    "Kavu Glider"
+   ]
+  },
+  {
+   "shape": "when this creature enters, draw a card, then discard a card.",
+   "cards": 10,
+   "examples": [
+    "Bellowing Crier",
+    "Elite Instructor",
+    "Icewind Elemental"
+   ]
+  },
+  {
+   "shape": "{mana}: return this card from your graveyard to your hand.",
+   "cards": 10,
+   "examples": [
+    "Abzan Devotee",
+    "Bestial Bloodline",
+    "Crown of Skemfar"
+   ]
+  },
+  {
+   "shape": "~ deals {n} damage to each creature and each player.",
+   "cards": 10,
+   "examples": [
+    "Cave-In",
+    "Dakmor Plague",
+    "Dry Spell"
+   ]
+  },
+  {
+   "shape": "creatures you control get {n}/{n}.",
+   "cards": 9,
+   "examples": [
+    "Death Pit Offering",
+    "Dictate of Heliod",
+    "Flowstone Surge"
+   ]
+  },
+  {
+   "shape": "enchant artifact",
+   "cards": 9,
+   "examples": [
+    "Animate Artifact",
+    "Disruption Aura",
+    "Ensoul Artifact"
+   ]
+  },
+  {
+   "shape": "enchanted creature gets {n}/{n} and has trample.",
+   "cards": 9,
+   "examples": [
+    "Audacity",
+    "Epic Proportions",
+    "Frantic Strength"
+   ]
+  },
+  {
+   "shape": "this creature enters with a {n}/{n} counter on it.",
+   "cards": 9,
+   "examples": [
+    "Dockworker Drone",
+    "Festercreep",
+    "Graft Surgeon"
+   ]
+  },
+  {
+   "shape": "when this creature enters, put a {n}/{n} counter on target creature.",
+   "cards": 9,
+   "examples": [
+    "Backup Agent",
+    "Bond Beetle",
+    "Dauntless Survivor"
+   ]
+  },
+  {
+   "shape": "whenever this creature deals combat damage to a player, put a {n}/{n} counter on it.",
+   "cards": 9,
+   "examples": [
+    "Bloodcrazed Neonate",
+    "Erdwal Ripper",
+    "Markov Blademaster"
+   ]
+  },
+  {
+   "shape": "whenever this creature or another ally you control enters, you may put a {n}/{n} counter on this creature.",
+   "cards": 9,
+   "examples": [
+    "Bojuka Brigand",
+    "Graypelt Hunter",
+    "Hada Freeblade"
+   ]
+  },
+  {
+   "shape": "~ deals {n} damage to target attacking or blocking creature.",
+   "cards": 9,
+   "examples": [
+    "Cosmium Blast",
+    "Divine Arrow",
+    "Dragon's Presence"
+   ]
+  },
+  {
+   "shape": "as an additional cost to cast this spell, discard {n} cards.",
+   "cards": 8,
+   "examples": [
+    "Cathartic Reunion",
+    "Firestorm",
+    "Insidious Dreams"
+   ]
+  },
+  {
+   "shape": "draw {n} cards, then discard a card.",
+   "cards": 8,
+   "examples": [
+    "Ancestral Reminiscence",
+    "Catalog",
+    "Enhanced Awareness"
+   ]
+  },
+  {
+   "shape": "enchant artifact or creature",
+   "cards": 8,
+   "examples": [
+    "Akki War Paint",
+    "Coma Veil",
+    "Encrust"
+   ]
+  },
+  {
+   "shape": "this creature doesn't untap during your untap step.",
+   "cards": 8,
+   "examples": [
+    "Black Carriage",
+    "Chained Brute",
+    "Deep-Slumber Titan"
+   ]
+  },
+  {
+   "shape": "whenever this creature deals combat damage to a player, draw a card.",
+   "cards": 8,
+   "examples": [
+    "Gateway Sneak",
+    "Illvoi Infiltrator",
+    "Nimble Brigand"
+   ]
+  },
+  {
+   "shape": "{mana}, discard a card: draw a card.",
+   "cards": 8,
+   "examples": [
+    "Charging Strifeknight",
+    "Compulsion",
+    "Famished Foragers"
+   ]
+  },
+  {
+   "shape": "{mana}, sacrifice this creature: draw a card.",
+   "cards": 8,
+   "examples": [
+    "Heart Warden",
+    "Illvoi Galeblade",
+    "Marker Beetles"
+   ]
+  },
+  {
+   "shape": "{mana}: this creature gains first strike until end of turn.",
+   "cards": 8,
+   "examples": [
+    "Disciple of the Old Ways",
+    "Emerald Dragonfly",
+    "Kessig Wolf"
+   ]
+  },
+  {
+   "shape": "all sliver creatures get {n}/{n}.",
+   "cards": 7,
+   "examples": [
+    "Blade Sliver",
+    "Bonesplitter Sliver",
+    "Might Sliver"
+   ]
+  },
+  {
+   "shape": "as this enchantment enters, choose a creature type.",
+   "cards": 7,
+   "examples": [
+    "An-Zerrin Ruins",
+    "Engineered Plague",
+    "Kindred Discovery"
+   ]
+  },
+  {
+   "shape": "counter target creature spell.",
+   "cards": 7,
+   "examples": [
+    "Bone to Ash",
+    "Essence Scatter",
+    "Exclude"
+   ]
+  },
+  {
+   "shape": "during your turn, this creature has first strike.",
+   "cards": 7,
+   "examples": [
+    "Ahn-Crop Invader",
+    "Bearer of Glory",
+    "Inspiring Paladin"
+   ]
+  },
+  {
+   "shape": "enchant permanent",
+   "cards": 7,
+   "examples": [
+    "Confiscate",
+    "Dream Leash",
+    "Elemental Resonance"
+   ]
+  },
+  {
+   "shape": "exile target creature.",
+   "cards": 7,
+   "examples": [
+    "Astral Confrontation",
+    "Deadly Rollick",
+    "Final Death"
+   ]
+  },
+  {
+   "shape": "prevent the next {n} damage that would be dealt to any target this turn.",
+   "cards": 7,
+   "examples": [
+    "Bandage",
+    "Heal",
+    "Hold at Bay"
+   ]
+  },
+  {
+   "shape": "when this creature enters, each opponent discards a card.",
+   "cards": 7,
+   "examples": [
+    "Burglar Rat",
+    "Cackling Fiend",
+    "Elderfang Disciple"
+   ]
+  },
+  {
+   "shape": "when this creature enters, target creature an opponent controls gets {n}/{n} until end of turn.",
+   "cards": 7,
+   "examples": [
+    "Ambush Gigapede",
+    "Brinebarrow Intruder",
+    "Burrog Befuddler"
+   ]
+  },
+  {
+   "shape": "whenever another creature you control enters, you gain {n} life.",
+   "cards": 7,
+   "examples": [
+    "Dazzling Angel",
+    "Greenhouse Propagator",
+    "Healer of the Pride"
+   ]
+  },
+  {
+   "shape": "whenever this creature becomes blocked, it gets {n}/{n} until end of turn.",
+   "cards": 7,
+   "examples": [
+    "Deeproot Warrior",
+    "Deepwood Wolverine",
+    "Norwood Warrior"
+   ]
+  },
+  {
+   "shape": "whenever this creature blocks or becomes blocked, it gets {n}/{n} until end of turn.",
+   "cards": 7,
+   "examples": [
+    "Brushwagg",
+    "Chub Toad",
+    "Dromosaur"
+   ]
+  },
+  {
+   "shape": "{mana}, sacrifice this creature: destroy target artifact or enchantment.",
+   "cards": 7,
+   "examples": [
+    "Cathar Commando",
+    "Caustic Caterpillar",
+    "Shattered Acolyte"
+   ]
+  },
+  {
+   "shape": "{mana}, {mana}: search your library for a rebel permanent card with mana value {n} or less, put it onto the battlefield, then shuffle.",
+   "cards": 7,
+   "examples": [
+    "Amrou Scout",
+    "Defiant Falcon",
+    "Ramosian Captain"
+   ]
+  },
+  {
+   "shape": "{mana}: this creature deals {n} damage to target player or planeswalker.",
+   "cards": 7,
+   "examples": [
+    "Chandra's Magmutt",
+    "Cinder Pyromancer",
+    "Flamewave Invoker"
+   ]
+  },
+  {
+   "shape": "{mana}: untap this creature.",
+   "cards": 7,
+   "examples": [
+    "Blizzard Elemental",
+    "Ethersworn Adjudicator",
+    "Futurist Operative"
+   ]
+  },
+  {
+   "shape": "~ deals {n} damage to target creature and you gain {n} life.",
+   "cards": 7,
+   "examples": [
+    "Douse in Gloom",
+    "Essence Extraction",
+    "Last Kiss"
+   ]
+  },
+  {
+   "shape": "add {mana}.",
+   "cards": 6,
+   "examples": [
+    "Channel the Suns",
+    "Culling the Weak",
+    "Dark Ritual"
+   ]
+  },
+  {
+   "shape": "at the beginning of your upkeep, this creature deals {n} damage to you.",
+   "cards": 6,
+   "examples": [
+    "Fledgling Djinn",
+    "Juzám Djinn",
+    "Nettletooth Djinn"
+   ]
+  },
+  {
+   "shape": "cast this spell only during the declare attackers step and only if you've been attacked this step.",
+   "cards": 6,
+   "examples": [
+    "Assassin's Blade",
+    "Eightfold Maze",
+    "Just Fate"
+   ]
+  },
+  {
+   "shape": "creatures you control have haste.",
+   "cards": 6,
+   "examples": [
+    "Cyclops of Eternal Fury",
+    "Fervor",
+    "Hammer of Purphoros"
+   ]
+  },
+  {
+   "shape": "creatures your opponents control get {n}/{n} until end of turn.",
+   "cards": 6,
+   "examples": [
+    "Blinding Spray",
+    "Cower in Fear",
+    "Hysterical Blindness"
+   ]
+  },
+  {
+   "shape": "destroy all enchantments.",
+   "cards": 6,
+   "examples": [
+    "Back to Nature",
+    "Cleanfall",
+    "Reverent Silence"
+   ]
+  },
+  {
+   "shape": "destroy target attacking creature.",
+   "cards": 6,
+   "examples": [
+    "Bright Reprisal",
+    "Eightfold Maze",
+    "Immolating Glare"
+   ]
+  },
+  {
+   "shape": "enchanted creature can't attack.",
+   "cards": 6,
+   "examples": [
+    "Cessation",
+    "Demonic Torment",
+    "Forced Worship"
+   ]
+  },
+  {
+   "shape": "exile target artifact or enchantment.",
+   "cards": 6,
+   "examples": [
+    "Altar's Light",
+    "Fade into Antiquity",
+    "Fate Forgotten"
+   ]
+  },
+  {
+   "shape": "other {color} creatures you control get {n}/{n}.",
+   "cards": 6,
+   "examples": [
+    "Meng Huo, Barbarian King",
+    "Paragon of Eternal Wilds",
+    "Paragon of Fierce Defiance"
+   ]
+  },
+  {
+   "shape": "sacrifice a creature: this creature gets {n}/{n} until end of turn.",
+   "cards": 6,
+   "examples": [
+    "Bloodthrone Vampire",
+    "Devouring Swarm",
+    "Fallen Angel"
+   ]
+  },
+  {
+   "shape": "sacrifice this creature: add {mana}.",
+   "cards": 6,
+   "examples": [
+    "Blood Pet",
+    "Blood Vassal",
+    "Catalyst Elemental"
+   ]
+  },
+  {
+   "shape": "target creature gets {n}/{n} and gains reach until end of turn. untap it.",
+   "cards": 6,
+   "examples": [
+    "Arachnoid Adaptation",
+    "High Stride",
+    "Leaping Ambush"
+   ]
+  },
+  {
+   "shape": "target player draws {n} cards.",
+   "cards": 6,
+   "examples": [
+    "Ancestral Recall",
+    "Braingeyser",
+    "Inspiration"
+   ]
+  },
+  {
+   "shape": "target spell or permanent becomes {color}.",
+   "cards": 6,
+   "examples": [
+    "Chaoslace",
+    "Deathlace",
+    "Lifelace"
+   ]
+  },
+  {
+   "shape": "this creature can't be blocked by more than {n} creature.",
+   "cards": 6,
+   "examples": [
+    "Bristling Boar",
+    "Charging Rhino",
+    "Ironhoof Ox"
+   ]
+  },
+  {
+   "shape": "when this creature enters, put a {n}/{n} counter on target creature you control.",
+   "cards": 6,
+   "examples": [
+    "Baleful Ammit",
+    "Crocodile of the Crossing",
+    "Kujar Seedsculptor"
+   ]
+  },
+  {
+   "shape": "when this creature enters, target creature can't block this turn.",
+   "cards": 6,
+   "examples": [
+    "Crossway Vampire",
+    "Fervent Cathar",
+    "Goblin Shortcutter"
+   ]
+  },
+  {
+   "shape": "when this creature enters, you lose {n} life.",
+   "cards": 6,
+   "examples": [
+    "Dread Reaper",
+    "Foul Imp",
+    "Necrogen Scudder"
+   ]
+  },
+  {
+   "shape": "when this creature enters, you may discard a card. if you do, draw a card.",
+   "cards": 6,
+   "examples": [
+    "Discerning Peddler",
+    "Fissure Wizard",
+    "Immersturm Raider"
+   ]
+  },
+  {
+   "shape": "whenever this creature blocks a creature with flying, this creature gets {n}/{n} until end of turn.",
+   "cards": 6,
+   "examples": [
+    "Ezuri's Archers",
+    "High-Rise Sawjack",
+    "Netcaster Spider"
+   ]
+  },
+  {
+   "shape": "whenever this creature blocks, it gets {n}/{n} until end of turn.",
+   "cards": 6,
+   "examples": [
+    "Folk of An-Havva",
+    "Giant Badger",
+    "Royal Trooper"
+   ]
+  },
+  {
+   "shape": "whenever you gain life, put a {n}/{n} counter on this creature.",
+   "cards": 6,
+   "examples": [
+    "Ajani's Pridemate",
+    "Bloodbond Vampire",
+    "Bloodthirsty Aerialist"
+   ]
+  },
+  {
+   "shape": "{color} spells you cast cost {mana} more to cast.",
+   "cards": 6,
+   "examples": [
+    "Alabaster Leech",
+    "Andradite Leech",
+    "Derelor"
+   ]
+  },
+  {
+   "shape": "{mana}: draw a card, then discard a card.",
+   "cards": 6,
+   "examples": [
+    "Arni, Humble Scribe",
+    "Bonded Fetch",
+    "Harrier Strix"
+   ]
+  },
+  {
+   "shape": "{mana}: return this creature to its owner's hand.",
+   "cards": 6,
+   "examples": [
+    "Blinking Spirit",
+    "Darting Merfolk",
+    "Fleeting Image"
+   ]
+  },
+  {
+   "shape": "{mana}: target creature gains flying until end of turn.",
+   "cards": 6,
+   "examples": [
+    "Harmattan Efreet",
+    "Keen Glidemaster",
+    "Merrow Levitator"
+   ]
+  },
+  {
+   "shape": "{mana}: target creature gains haste until end of turn.",
+   "cards": 6,
+   "examples": [
+    "Akki Drillmaster",
+    "Axgard Cavalry",
+    "Battle Rampart"
+   ]
+  },
+  {
+   "shape": "{mana}: this creature can't be blocked this turn.",
+   "cards": 6,
+   "examples": [
+    "Agent of Horizons",
+    "Ashiok's Skulker",
+    "Blockade Runner"
+   ]
+  },
+  {
+   "shape": "{mana}: this creature deals {n} damage to each opponent.",
+   "cards": 6,
+   "examples": [
+    "Brimstone Trebuchet",
+    "Lightning-Rig Crew",
+    "Lobber Crew"
+   ]
+  },
+  {
+   "shape": "~ deals {n} damage to target creature. if that creature would die this turn, exile it instead.",
+   "cards": 6,
+   "examples": [
+    "Feed the Flames",
+    "Lava Coil",
+    "Magma Spray"
+   ]
+  },
+  {
+   "shape": "• put a {n}/{n} counter on this creature.",
+   "cards": 6,
+   "examples": [
+    "Aven Surveyor",
+    "Defiant Ogre",
+    "Hooded Assassin"
+   ]
+  },
+  {
+   "shape": "all creatures able to block this creature do so.",
+   "cards": 5,
+   "examples": [
+    "Elvish Bard",
+    "Nessian Boar",
+    "Prized Unicorn"
+   ]
+  },
+  {
+   "shape": "as an additional cost to cast this spell, discard a card.",
+   "cards": 5,
+   "examples": [
+    "Mardu Outrider",
+    "Thrill of Possibility",
+    "Tormenting Voice"
+   ]
+  },
+  {
+   "shape": "as an additional cost to cast this spell, exile a creature card from your graveyard.",
+   "cards": 5,
+   "examples": [
+    "Cobbled Lancer",
+    "Headless Skaab",
+    "Makeshift Mauler"
+   ]
+  },
+  {
+   "shape": "as an additional cost to cast this spell, pay {n} life.",
+   "cards": 5,
+   "examples": [
+    "Bond of Agony",
+    "Hatred",
+    "Necrologia"
+   ]
+  },
+  {
+   "shape": "as an additional cost to cast this spell, sacrifice an artifact or creature.",
+   "cards": 5,
+   "examples": [
+    "Artillerize",
+    "Costly Plunder",
+    "Embrace Oblivion"
+   ]
+  },
+  {
+   "shape": "at the beginning of the end step, return this creature to its owner's hand.",
+   "cards": 5,
+   "examples": [
+    "Archwing Dragon",
+    "Glitterfang",
+    "Viashino Cutthroat"
+   ]
+  },
+  {
+   "shape": "at the beginning of the end step, sacrifice this creature.",
+   "cards": 5,
+   "examples": [
+    "Arc Runner",
+    "Ball Lightning",
+    "Groundbreaker"
+   ]
+  },
+  {
+   "shape": "at the beginning of your upkeep, return a {color} creature you control to its owner's hand.",
+   "cards": 5,
+   "examples": [
+    "Eiganjo Free-Riders",
+    "Oni of Wild Places",
+    "Stampeding Serow"
+   ]
+  },
+  {
+   "shape": "attacking creatures get {n}/{n} until end of turn.",
+   "cards": 5,
+   "examples": [
+    "Army of Allah",
+    "Hydrolash",
+    "Lethargy Trap"
+   ]
+  },
+  {
+   "shape": "destroy target tapped creature.",
+   "cards": 5,
+   "examples": [
+    "Assassinate",
+    "Death Stroke",
+    "Swift Response"
+   ]
+  },
+  {
+   "shape": "each player can't cast more than {n} spell each turn.",
+   "cards": 5,
+   "examples": [
+    "Arcane Laboratory",
+    "Archon of Emeria",
+    "Eidolon of Rhetoric"
+   ]
+  },
+  {
+   "shape": "enchanted creature gets {n}/{n} and has haste.",
+   "cards": 5,
+   "examples": [
+    "Cartouche of Zeal",
+    "Goblin War Paint",
+    "Hammerhand"
+   ]
+  },
+  {
+   "shape": "exile target creature or planeswalker.",
+   "cards": 5,
+   "examples": [
+    "Eaten Alive",
+    "Feed the Serpent",
+    "Necrotic Fumes"
+   ]
+  },
+  {
+   "shape": "if a {color} source would deal damage to you, prevent {n} of that damage.",
+   "cards": 5,
+   "examples": [
+    "Sphere of Duty",
+    "Sphere of Grace",
+    "Sphere of Law"
+   ]
+  },
+  {
+   "shape": "if this card is in your opening hand, you may begin the game with it on the battlefield.",
+   "cards": 5,
+   "examples": [
+    "Leyline of Anticipation",
+    "Leyline of Lifeforce",
+    "Leyline of Punishment"
+   ]
+  },
+  {
+   "shape": "other creatures you control get {n}/{n}.",
+   "cards": 5,
+   "examples": [
+    "Benalish Marshal",
+    "Blessed Orator",
+    "Elesh Norn, Grand Cenobite"
+   ]
+  },
+  {
+   "shape": "prevent all combat damage that would be dealt this turn.",
+   "cards": 5,
+   "examples": [
+    "Darkness",
+    "Fog",
+    "Holy Day"
+   ]
+  },
+  {
+   "shape": "put target creature on top of its owner's library.",
+   "cards": 5,
+   "examples": [
+    "Excommunicate",
+    "Forced Retreat",
+    "Griptide"
+   ]
+  },
+  {
+   "shape": "return target creature card from your graveyard to the battlefield.",
+   "cards": 5,
+   "examples": [
+    "Breath of Life",
+    "False Defeat",
+    "Resurrection"
+   ]
+  },
+  {
+   "shape": "skip your draw step.",
+   "cards": 5,
+   "examples": [
+    "Infernal Sovereign",
+    "Psychic Possession",
+    "Recycle"
+   ]
+  },
+  {
+   "shape": "sliver creatures you control get {n}/{n}.",
+   "cards": 5,
+   "examples": [
+    "Battle Sliver",
+    "Cleaving Sliver",
+    "Megantic Sliver"
+   ]
+  },
+  {
+   "shape": "target creature can't be blocked this turn.",
+   "cards": 5,
+   "examples": [
+    "Enter the Enigma",
+    "Infiltrate",
+    "Teleport"
+   ]
+  },
+  {
+   "shape": "target creature gets {n}/{n} and gains lifelink until end of turn.",
+   "cards": 5,
+   "examples": [
+    "Give In to Violence",
+    "Grotesque Mutation",
+    "Moment of Defiance"
+   ]
+  },
+  {
+   "shape": "target player draws {n} cards and loses {n} life.",
+   "cards": 5,
+   "examples": [
+    "Blood Pact",
+    "Damnable Pact",
+    "Harrowing Journey"
+   ]
+  },
+  {
+   "shape": "this creature can block an additional creature each combat.",
+   "cards": 5,
+   "examples": [
+    "Foriysian Brigade",
+    "Foriysian Interceptor",
+    "Ghastbark Twins"
+   ]
+  },
+  {
+   "shape": "this creature can't attack or block alone.",
+   "cards": 5,
+   "examples": [
+    "Bonded Horncrest",
+    "Ember Beast",
+    "Jackal Familiar"
+   ]
+  },
+  {
+   "shape": "this creature can't be blocked by creatures with power {n} or greater.",
+   "cards": 5,
+   "examples": [
+    "Amrou Kithkin",
+    "Beloved Princess",
+    "Duskmantle Operative"
+   ]
+  },
+  {
+   "shape": "this creature gets {n}/{n} as long as you control another {color} creature.",
+   "cards": 5,
+   "examples": [
+    "Ashenmoor Cohort",
+    "Ballynock Cohort",
+    "Briarberry Cohort"
+   ]
+  },
+  {
+   "shape": "this creature must be blocked if able.",
+   "cards": 5,
+   "examples": [
+    "Canopy Stalker",
+    "Fear of Being Hunted",
+    "Gaea's Protector"
+   ]
+  },
+  {
+   "shape": "when this aura is put into a graveyard from the battlefield, return it to its owner's hand.",
+   "cards": 5,
+   "examples": [
+    "Brilliant Halo",
+    "Cessation",
+    "Despondency"
+   ]
+  },
+  {
+   "shape": "when this creature dies, it deals {n} damage to any target.",
+   "cards": 5,
+   "examples": [
+    "Dynamite Diver",
+    "Mudbutton Torchrunner",
+    "Pitchburn Devils"
+   ]
+  },
+  {
+   "shape": "when this creature dies, put a {n}/{n} counter on target creature you control.",
+   "cards": 5,
+   "examples": [
+    "Goblin Assault Team",
+    "Guul Draz Mucklord",
+    "Lawless Broker"
+   ]
+  },
+  {
+   "shape": "when this creature enters, create a {n}/{n} {color} thopter artifact creature token with flying.",
+   "cards": 5,
+   "examples": [
+    "Aspiring Aeronaut",
+    "Aviation Pioneer",
+    "Ghirapur Gearcrafter"
+   ]
+  },
+  {
+   "shape": "when this creature enters, creatures you control get {n}/{n} until end of turn.",
+   "cards": 5,
+   "examples": [
+    "Ampryn Tactician",
+    "Civic Stalwart",
+    "Earth-Origin Yak"
+   ]
+  },
+  {
+   "shape": "when this enchantment enters, exile target nonland permanent an opponent controls until this enchantment leaves the battlefield.",
+   "cards": 5,
+   "examples": [
+    "Banishing Light",
+    "Borrowed Time",
+    "Hieromancer's Cage"
+   ]
+  },
+  {
+   "shape": "whenever another creature you control enters, this creature gets {n}/{n} until end of turn.",
+   "cards": 5,
+   "examples": [
+    "Beast-Kin Ranger",
+    "Crossroads Watcher",
+    "Griffin Protector"
+   ]
+  },
+  {
+   "shape": "whenever you cast a {color} spell, you may untap this creature.",
+   "cards": 5,
+   "examples": [
+    "Ballynock Trapper",
+    "Cinder Pyromancer",
+    "Merrow Bonegnawer"
+   ]
+  },
+  {
+   "shape": "you may have this creature assign its combat damage as though it weren't blocked.",
+   "cards": 5,
+   "examples": [
+    "Deathcoil Wurm",
+    "Lone Wolf",
+    "Pride of Lions"
+   ]
+  },
+  {
+   "shape": "{mana}, sacrifice another creature: put a {n}/{n} counter on this creature.",
+   "cards": 5,
+   "examples": [
+    "Gobbling Ooze",
+    "Hobblefiend",
+    "Hungry Ghoul"
+   ]
+  },
+  {
+   "shape": "{mana}, sacrifice this creature: it deals {n} damage to any target.",
+   "cards": 5,
+   "examples": [
+    "Crackling Triton",
+    "Ember Hauler",
+    "Fanatical Firebrand"
+   ]
+  },
+  {
+   "shape": "{mana}, {mana}: add {n} mana of any color.",
+   "cards": 5,
+   "examples": [
+    "Ceta Disciple",
+    "Helionaut",
+    "Necra Disciple"
+   ]
+  },
+  {
+   "shape": "{mana}, {mana}: target creature gains first strike until end of turn.",
+   "cards": 5,
+   "examples": [
+    "Granger Guildmage",
+    "Icatian Scout",
+    "Nightscape Apprentice"
+   ]
+  },
+  {
+   "shape": "{mana}, {mana}: target creature gains flying until end of turn.",
+   "cards": 5,
+   "examples": [
+    "Ana Disciple",
+    "Bant Battlemage",
+    "Caller of Gales"
+   ]
+  },
+  {
+   "shape": "{mana}: draw a card.",
+   "cards": 5,
+   "examples": [
+    "Archivist",
+    "Azure Mage",
+    "Oath of Lim-Dûl"
+   ]
+  },
+  {
+   "shape": "{mana}: target creature with power {n} or less can't be blocked this turn.",
+   "cards": 5,
+   "examples": [
+    "Crafty Pathmage",
+    "Dwarven Nomad",
+    "Dwarven Warriors"
+   ]
+  },
+  {
+   "shape": "{mana}: the next time a {color} source of your choice would deal damage to you this turn, prevent that damage.",
+   "cards": 5,
+   "examples": [
+    "Circle of Protection: Black",
+    "Circle of Protection: Blue",
+    "Circle of Protection: Green"
+   ]
+  },
+  {
+   "shape": "{mana}: this creature deals {n} damage to any target and {n} damage to you.",
+   "cards": 5,
+   "examples": [
+    "Brothers of Fire",
+    "Fireslinger",
+    "Goblin Artillery"
+   ]
+  },
+  {
+   "shape": "{mana}: this creature gets {n}/{n} and gains flying until end of turn.",
+   "cards": 5,
+   "examples": [
+    "Dreadwing",
+    "Glintwing Invoker",
+    "Hyalopterous Lemure"
+   ]
+  },
+  {
+   "shape": "{mana}: untap target land.",
+   "cards": 5,
+   "examples": [
+    "Blossom Dryad",
+    "Juniper Order Druid",
+    "Ley Druid"
+   ]
+  },
+  {
+   "shape": "{mana}: you gain {n} life.",
+   "cards": 5,
+   "examples": [
+    "Ezzaroot Channeler",
+    "Marble Chalice",
+    "Silent Attendant"
+   ]
+  },
+  {
+   "shape": "{n} or more target creatures become {color} until end of turn.",
+   "cards": 5,
+   "examples": [
+    "Dwarven Song",
+    "Heaven's Gate",
+    "Sea Kings' Blessing"
+   ]
+  },
+  {
+   "shape": "~ deals {n} damage to any target and you gain {n} life.",
+   "cards": 5,
+   "examples": [
+    "Agonizing Syphon",
+    "Consume Spirit",
+    "Essence Drain"
+   ]
+  },
+  {
+   "shape": "• creatures you control get {n}/{n} until end of turn.",
+   "cards": 5,
+   "examples": [
+    "Defend the Campus",
+    "Fortify",
+    "Fortify"
+   ]
+  },
+  {
+   "shape": "as an additional cost to cast this spell, exile {n} creature cards from your graveyard.",
+   "cards": 4,
+   "examples": [
+    "Chill Haunting",
+    "Haunting Misery",
+    "Skaab Goliath"
+   ]
+  },
+  {
+   "shape": "as an additional cost to cast this spell, sacrifice a land.",
+   "cards": 4,
+   "examples": [
+    "Crop Rotation",
+    "Magma Rift",
+    "Raze"
+   ]
+  },
+  {
+   "shape": "as an additional cost to cast this spell, sacrifice an artifact.",
+   "cards": 4,
+   "examples": [
+    "Incendiary Sabotage",
+    "Kuldotha Rebirth",
+    "Shrapnel Blast"
+   ]
+  },
+  {
+   "shape": "creatures your opponents control enter tapped.",
+   "cards": 4,
+   "examples": [
+    "Authority of the Consuls",
+    "Imposing Sovereign",
+    "Kinjalli's Sunwing"
+   ]
+  },
+  {
+   "shape": "destroy target creature with power {n} or less.",
+   "cards": 4,
+   "examples": [
+    "Defeat",
+    "Killing Glare",
+    "Reave Soul"
+   ]
+  },
+  {
+   "shape": "destroy target nonblack creature.",
+   "cards": 4,
+   "examples": [
+    "Doom Blade",
+    "Ghostly Visit",
+    "Hand of Death"
+   ]
+  },
+  {
+   "shape": "during your turn, this creature gets {n}/{n}.",
+   "cards": 4,
+   "examples": [
+    "Dapper Shieldmate",
+    "Hardy Veteran",
+    "Sporeback Wolf"
+   ]
+  },
+  {
+   "shape": "enchanted creature gets {n}/{n} and has vigilance.",
+   "cards": 4,
+   "examples": [
+    "Candlelight Vigil",
+    "Knightly Valor",
+    "Marked by Honor"
+   ]
+  },
+  {
+   "shape": "enchanted creature has \"{mana}: this creature deals {n} damage to any target.\"",
+   "cards": 4,
+   "examples": [
+    "Hermetic Study",
+    "Hypervolt Grasp",
+    "Power of Fire"
+   ]
+  },
+  {
+   "shape": "enchanted creature has first strike.",
+   "cards": 4,
+   "examples": [
+    "Galvanic Arc",
+    "Lance",
+    "Reflexes"
+   ]
+  },
+  {
+   "shape": "enchanted permanent can't attack or block, and its activated abilities can't be activated.",
+   "cards": 4,
+   "examples": [
+    "Nahiri's Binding",
+    "Petrify",
+    "Planar Disruption"
+   ]
+  },
+  {
+   "shape": "if you control a commander, you may cast this spell without paying its mana cost.",
+   "cards": 4,
+   "examples": [
+    "Deadly Rollick",
+    "Deflecting Swat",
+    "Fierce Guardianship"
+   ]
+  },
+  {
+   "shape": "if you would gain life, you gain that much life plus {n} instead.",
+   "cards": 4,
+   "examples": [
+    "Angel of Vitality",
+    "Heron of Hope",
+    "Honor Troll"
+   ]
+  },
+  {
+   "shape": "landfall - whenever a land you control enters, put a {n}/{n} counter on this creature.",
+   "cards": 4,
+   "examples": [
+    "Prowling Felidar",
+    "Seedship Agrarian",
+    "Territorial Scythecat"
+   ]
+  },
+  {
+   "shape": "landfall - whenever a land you control enters, you gain {n} life.",
+   "cards": 4,
+   "examples": [
+    "Eumidian Terrabotanist",
+    "Jaddi Offshoot",
+    "Kazandu Nectarpot"
+   ]
+  },
+  {
+   "shape": "look at the top {n} cards of your library. put {n} of them into your hand and the rest into your graveyard.",
+   "cards": 4,
+   "examples": [
+    "Ancestral Memories",
+    "Glimpse the Future",
+    "Ransack the Lab"
+   ]
+  },
+  {
+   "shape": "other elves you control get {n}/{n}.",
+   "cards": 4,
+   "examples": [
+    "Canopy Tactician",
+    "Elvish Clancaller",
+    "Imperious Perfect"
+   ]
+  },
+  {
+   "shape": "other {color} creatures get {n}/{n}.",
+   "cards": 4,
+   "examples": [
+    "Ascendant Evincar",
+    "Crovax, Ascendant Hero",
+    "Stronghold Taskmaster"
+   ]
+  },
+  {
+   "shape": "play with the top card of your library revealed.",
+   "cards": 4,
+   "examples": [
+    "Future Sight",
+    "Garruk's Horde",
+    "Goblin Spy"
+   ]
+  },
+  {
+   "shape": "put any number of target creature cards from your graveyard on top of your library.",
+   "cards": 4,
+   "examples": [
+    "Bone Harvest",
+    "Footbottom Feast",
+    "Forever Young"
+   ]
+  },
+  {
+   "shape": "reach, vigilance",
+   "cards": 4,
+   "examples": [
+    "Bitterbow Sharpshooters",
+    "Chancellor of the Tangle",
+    "Curious Altisaur"
+   ]
+  },
+  {
+   "shape": "return target nonland permanent to its owner's hand.",
+   "cards": 4,
+   "examples": [
+    "Disperse",
+    "Leave in the Dust",
+    "Machine Over Matter"
+   ]
+  },
+  {
+   "shape": "sacrifice this creature: destroy target enchantment.",
+   "cards": 4,
+   "examples": [
+    "Felidar Cub",
+    "Kami of Ancient Law",
+    "Keening Apparition"
+   ]
+  }
+ ]
+}

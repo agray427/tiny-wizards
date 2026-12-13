@@ -1,0 +1,147 @@
+Big Wind Spirit (Air Elemental)
+  Creature · Spirit
+  Flying
+  4/4
+Kind Angel (Angel of Mercy)
+  Creature · Angel
+  Flying
+  Enters: you get 3 life.
+  3/3
+Knight and Helper (Attended Knight)
+  Creature · Human Knight
+  First Strike
+  Enters: make 1 Soldier (1/1).
+  2/2
+Centaur (Centaur Courser)
+  Creature · Centaur Warrior
+  3/3
+Child of Night
+  Creature · Vampire
+  Lifelink
+  2/1
+Thinking Cloud (Cloudkin Seer)
+  Creature · Spirit Wizard
+  Flying
+  Enters: draw 1 card.
+  2/1
+Huge Dinosaur (Colossal Dreadmaw)
+  Creature · Dinosaur
+  Trample
+  6/6
+Front Soldier (Elite Vanguard)
+  Creature · Human Soldier
+  2/1
+Forest
+  Basic Land
+  Tap for green mana.
+Frost Breath
+  Instant
+  Turn up to 2 creatures sideways. They stay sideways through their next wake-up.
+Baby Dragon (Furnace Whelp)
+  Creature · Dragon
+  Flying
+  Pay {R}: this creature gets +1 power this turn. Repeat!
+  2/2
+Stomping Beast (Garruk's Companion)
+  Creature · Beast
+  Trample
+  3/2
+Giant Growth
+  Instant
+  A creature gets +3/+3 this turn.
+Giant Spider
+  Creature · Spider
+  Reach
+  2/4
+Gravedigger
+  Creature · Zombie
+  Enters: you may put a creature card from your graveyard into your hand.
+  2/2
+Hill Giant
+  Creature · Giant
+  3/3
+Island
+  Basic Land
+  Tap for blue mana.
+Armored Beast (Leatherback Baloth)
+  Creature · Beast
+  4/5
+Lightning Strike
+  Instant
+  Zap any target for 3.
+Elephant Soldier (Loxodon Line Breaker)
+  Creature · Elephant Soldier
+  3/2
+Mist Raven
+  Creature · Bird
+  Flying
+  Enters: send a creature back to its owner's hand.
+  2/2
+Mountain
+  Basic Land
+  Tap for red mana.
+Destroy! (Murder)
+  Instant
+  Destroy a creature.
+Plains
+  Basic Land
+  Tap for white mana.
+Bite (Rabid Bite)
+  Sorcery
+  A creature you control bites a creature you don't control. The bite does damage equal to its power.
+Raise the Alarm
+  Instant
+  Make 2 Soldiers (1/1).
+Shivan Dragon
+  Creature · Dragon
+  Flying
+  Pay {R}: this creature gets +1 power this turn. Repeat!
+  5/5
+Shock
+  Instant
+  Zap any target for 2.
+Soldier
+  Token · Creature · Soldier
+  1/1
+Storm Crow
+  Creature · Bird
+  Flying
+  1/2
+Suntail Hawk
+  Creature · Bird
+  Flying
+  1/1
+Swamp
+  Basic Land
+  Tap for black mana.
+Thundering Giant
+  Creature · Giant
+  Haste
+  4/3
+Poison Rat (Typhoid Rats)
+  Creature · Rat
+  Deathtouch
+  1/1
+Go Back Home! (Unsummon)
+  Instant
+  Send a creature back to its owner's hand.
+Sneaky Vampire (Vampire Interloper)
+  Creature · Vampire Scout
+  Flying, Can't Block
+  2/1
+Noble Vampire (Vampire Sovereign)
+  Creature · Vampire Noble
+  Flying
+  Enters: an opponent loses 3 life and you get 3.
+  3/4
+Fire Lizard (Viashino Pyromancer)
+  Creature · Lizard Wizard
+  Enters: zap a player for 2.
+  2/1
+Zombie (Walking Corpse)
+  Creature · Zombie
+  2/2
+Wind Drake
+  Creature · Drake
+  Flying
+  2/2

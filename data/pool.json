@@ -1,0 +1,6 @@
+{
+  "query": "f:vintage -is:digital -is:universesbeyond -st:funny c=1 is:normal -is:dfc -is:split -is:adventure -is:flip -is:meld -is:leveler -t:planeswalker -t:battle -t:saga -t:dungeon -t:attraction -t:contraption -t:plane -o:\"{E}\" -o:experience -o:poison -o:monarch -o:initiative -is:hybrid -is:phyrexian -o:\"{C}\" -m:{C} -t:snow -o:\"{S}\"",
+  "keywords": ["Flying", "Reach", "First strike", "Double strike", "Deathtouch", "Lifelink", "Trample", "Haste", "Vigilance", "Defender", "Indestructible", "Flash", "Enchant", "Fight", "Landfall"],
+  "max_text_length": 150,
+  "remove": []
+}

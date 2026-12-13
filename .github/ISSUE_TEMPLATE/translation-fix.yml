@@ -1,0 +1,27 @@
+name: Translation mistake
+description: A word or sentence is wrong in a language you speak.
+labels: [translation]
+body:
+  - type: markdown
+    attributes:
+      value: You can also fix it yourself on the [Translate page](https://agray427.github.io/tiny-wizards/#translate).
+  - type: input
+    id: language
+    attributes:
+      label: Language
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Which card or sentence?
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What should it say?

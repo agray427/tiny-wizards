@@ -1,0 +1,83 @@
+{
+  "decks": [
+    {
+      "id": "w1",
+      "colors": ["w"],
+      "name": { "en": "White Deck", "es": "Mazo blanco" },
+      "description": { "en": "Brave soldiers and flying friends. Make more soldiers and get life.", "es": "Soldados valientes y amigos que vuelan. Crea más soldados y gana vidas." },
+      "cards": [
+        { "id": "elite_vanguard", "count": 4 },
+        { "id": "suntail_hawk", "count": 4 },
+        { "id": "raise_the_alarm", "count": 4 },
+        { "id": "attended_knight", "count": 4 },
+        { "id": "loxodon_line_breaker", "count": 4 },
+        { "id": "angel_of_mercy", "count": 4 },
+        { "id": "plains", "count": 16 }
+      ]
+    },
+    {
+      "id": "u1",
+      "colors": ["u"],
+      "name": { "en": "Blue Deck", "es": "Mazo azul" },
+      "description": { "en": "Flyers that rule the sky. Send creatures home or freeze them.", "es": "Seres que vuelan y mandan en el cielo. Manda criaturas a casa o congélalas." },
+      "cards": [
+        { "id": "storm_crow", "count": 4 },
+        { "id": "cloudkin_seer", "count": 4 },
+        { "id": "wind_drake", "count": 4 },
+        { "id": "mist_raven", "count": 4 },
+        { "id": "air_elemental", "count": 4 },
+        { "id": "unsummon", "count": 2 },
+        { "id": "frost_breath", "count": 2 },
+        { "id": "island", "count": 16 }
+      ]
+    },
+    {
+      "id": "b1",
+      "colors": ["b"],
+      "name": { "en": "Black Deck", "es": "Mazo negro" },
+      "description": { "en": "Vampires, rats and zombies. Destroy creatures and dig up your own.", "es": "Vampiros, ratas y zombis. Destruye criaturas y desentierra las tuyas." },
+      "cards": [
+        { "id": "typhoid_rats", "count": 2 },
+        { "id": "child_of_night", "count": 4 },
+        { "id": "vampire_interloper", "count": 4 },
+        { "id": "walking_corpse", "count": 4 },
+        { "id": "murder", "count": 4 },
+        { "id": "gravedigger", "count": 4 },
+        { "id": "vampire_sovereign", "count": 2 },
+        { "id": "swamp", "count": 16 }
+      ]
+    },
+    {
+      "id": "r1",
+      "colors": ["r"],
+      "name": { "en": "Red Deck", "es": "Mazo rojo" },
+      "description": { "en": "Fire, giants and dragons. Zap creatures and players.", "es": "Fuego, gigantes y dragones. Haz daño a criaturas y jugadores." },
+      "cards": [
+        { "id": "shock", "count": 4 },
+        { "id": "viashino_pyromancer", "count": 4 },
+        { "id": "lightning_strike", "count": 4 },
+        { "id": "hill_giant", "count": 2 },
+        { "id": "furnace_whelp", "count": 4 },
+        { "id": "thundering_giant", "count": 2 },
+        { "id": "shivan_dragon", "count": 4 },
+        { "id": "mountain", "count": 16 }
+      ]
+    },
+    {
+      "id": "g1",
+      "colors": ["g"],
+      "name": { "en": "Green Deck", "es": "Mazo verde" },
+      "description": { "en": "Big beasts that stomp. Make a creature bigger or bite.", "es": "Bestias grandes que pisan fuerte. Haz más grande a una criatura o muerde." },
+      "cards": [
+        { "id": "giant_growth", "count": 4 },
+        { "id": "rabid_bite", "count": 2 },
+        { "id": "garruks_companion", "count": 4 },
+        { "id": "centaur_courser", "count": 4 },
+        { "id": "leatherback_baloth", "count": 4 },
+        { "id": "giant_spider", "count": 4 },
+        { "id": "colossal_dreadmaw", "count": 2 },
+        { "id": "forest", "count": 16 }
+      ]
+    }
+  ]
+}

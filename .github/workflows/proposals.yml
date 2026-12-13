@@ -1,0 +1,64 @@
+name: Proposals
+
+on:
+  issues:
+    types: [opened, edited, reopened, closed]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: proposal-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  propose:
+    if: contains(github.event.issue.labels.*.name, 'proposal') || startsWith(github.event.issue.body, '### Change')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Close the pull request
+        if: github.event.action == 'closed'
+        run: node tools/propose.mjs publish "$GITHUB_EVENT_PATH"
+
+      - run: npm ci --omit=dev
+        if: github.event.action != 'closed'
+
+      - name: Apply the change
+        if: github.event.action != 'closed'
+        id: apply
+        run: node tools/propose.mjs apply "$GITHUB_EVENT_PATH"
+
+      - name: Test
+        if: steps.apply.outputs.ok == 'true'
+        run: |
+          if npm test > .proposal/test.txt 2>&1; then echo passed > .proposal/test-status; else echo failed > .proposal/test-status; fi
+          grep -E "^not ok|^# (pass|fail)" .proposal/test.txt || true
+
+      - uses: actions/cache@v4
+        if: steps.apply.outputs.ok == 'true'
+        with:
+          path: .cache/art
+          key: art-${{ hashFiles('data/scryfall.json') }}
+          restore-keys: art-
+
+      - name: Before and after pictures
+        if: steps.apply.outputs.ok == 'true'
+        continue-on-error: true
+        run: node tools/preview.mjs
+
+      - name: Open or update the pull request
+        if: github.event.action != 'closed' && steps.apply.outcome == 'success'
+        run: node tools/propose.mjs publish "$GITHUB_EVENT_PATH"
