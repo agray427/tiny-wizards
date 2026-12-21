@@ -546,9 +546,6 @@
       "keywords": [
         "First strike"
       ],
-      "tokens": [
-        "eac25f12-6459-438c-a09e-93e23d2cf80d"
-      ],
       "printed_names": {
         "es": "Caballero asistente",
         "fr": "Chevalière accompagnée",
@@ -560,7 +557,10 @@
         "ru": "Сопровождаемый Рыцарь",
         "zh-Hans": "扈伴骑士",
         "zh-Hant": "扈伴騎士"
-      }
+      },
+      "tokens": [
+        "eac25f12-6459-438c-a09e-93e23d2cf80d"
+      ]
     },
     "2f5bf099-2e01-4e1c-9ebf-0ce0ac66939e": {
       "name": "Centaur Courser",
@@ -1191,9 +1191,6 @@
         "W"
       ],
       "keywords": [],
-      "tokens": [
-        "eac25f12-6459-438c-a09e-93e23d2cf80d"
-      ],
       "printed_names": {
         "es": "Dar la alarma",
         "fr": "Sonner l'alerte",
@@ -1205,7 +1202,10 @@
         "ru": "Поднять Тревогу",
         "zh-Hans": "扬起警报",
         "zh-Hant": "揚起警報"
-      }
+      },
+      "tokens": [
+        "eac25f12-6459-438c-a09e-93e23d2cf80d"
+      ]
     },
     "711eea87-0fa3-46e0-a42b-fa5a86455f04": {
       "name": "Shivan Dragon",

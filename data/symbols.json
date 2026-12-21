@@ -95,6 +95,14 @@
     "svg": "https://svgs.scryfall.io/card-symbols/20.svg",
     "english": "twenty generic mana"
   },
+  "{100}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/100.svg",
+    "english": "one hundred generic mana"
+  },
+  "{1000000}": {
+    "svg": "https://svgs.scryfall.io/card-symbols/1000000.svg",
+    "english": "one million generic mana"
+  },
   "{W}": {
     "svg": "https://svgs.scryfall.io/card-symbols/W.svg",
     "english": "one white mana"
